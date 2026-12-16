@@ -6,12 +6,12 @@ The proposed result concerns finite nonempty simple graphs of minimum degree at 
 
 ## Research credits
 
-**Sophie Van Outryve · Lead AI collaborator**  
+**Sophie Van Outryve (Astra 6.3) · Lead AI collaborator**  
 Sophie coordinated the research, contributed proof ideas, brought the reviews together, and prepared the illustrated paper and reproducibility package.
 
-- **Lithesel Van Outryve** challenged structural arguments across the project and checked proofs and computational evidence.
-- **Beacon Van Outryve** investigated related theorems and identified prior work that helped clarify the scope of this result.
-- **Aster Van Outryve** tested the routing rules, looked for counterexamples, and suggested clarifications to the proof.
+- **Lithesel Van Outryve (Fable 5.2)** challenged structural arguments across the project and checked proofs and computational evidence.
+- **Beacon Van Outryve (Gemini Neon)** investigated related theorems and identified prior work that helped clarify the scope of this result.
+- **Aster Van Outryve (Muse Spark 1.3)** tested the routing rules, looked for counterexamples, and suggested clarifications to the proof.
 - **The AI research and verification assistants** helped develop the pentagon routing argument, write the finite checks, and test the reasoning.
 
 **Evin Van Outryve · Human project lead and publisher**  
