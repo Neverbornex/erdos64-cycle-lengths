@@ -1,0 +1,730 @@
+Verified 33 hashes. Rebuilding from sources in a new directory.
++ lean --version
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
++ lean --githash
+6caaee842e9495688c1567e78c0e68dbb96942aa
++ lean -j4 -DwarningAsError=true -o HighGirth.olean HighGirth.lean
+'RawLog.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RawLog.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ListForm.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ListForm.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reader.deficit_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reader.family_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.Pack.Sophie.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o FlexibleWindow.olean FlexibleWindow.lean
+'StageZero.Flexible.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.Flexible.choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.Flexible.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o Examples.olean Examples.lean
+
++ lean -j4 -DwarningAsError=true -o Selector.olean Selector.lean
+'StageZero.Selector.resilient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.Selector.selections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.Selector.examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.Selector.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.Selector.twice_fifth' depends on axioms: [propext, Quot.sound]
++ lean -j4 -DwarningAsError=true -o Simultaneous.olean Simultaneous.lean
+'StageZero.Simultaneous.robust_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.Simultaneous.flexible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.Simultaneous.package_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.Simultaneous.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.Simultaneous.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o Tunable.olean Tunable.lean
+'StageZero.Tunable.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.Tunable.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.Tunable.schedule' depends on axioms: [propext, Quot.sound]
+'StageZero.Tunable.raw_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.Tunable.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o IntervalLower.olean IntervalLower.lean
+'StageZero.IntervalLower.EdgeOnly' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.forget' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.different' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.reverse_pair' depends on axioms: [propext]
+'StageZero.IntervalLower.at_edge' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.wrap' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.prev' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.prev_step' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.two_sides' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.incident' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.common_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.packing_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.through' does not depend on any axioms
+'StageZero.IntervalLower.through_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.through_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.sum_last' depends on axioms: [propext]
+'StageZero.IntervalLower.through_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.through_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.request' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.exact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.sharpened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.step_prev' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.edges_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.meets_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.interval_order' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o FamilyReduction.olean FamilyReduction.lean
+'StageZero.IntervalLower.FamilyAt' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.CubicFamily' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.Forces' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.floor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.LeastGirth' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.least_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StageZero.IntervalLower.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o Controls.olean Controls.lean
+'StageZero.IntervalLower.Controls.first_interval' does not depend on any axioms
+'StageZero.IntervalLower.Controls.short_walks' depends on axioms: [propext, Quot.sound]
+'StageZero.IntervalLower.Controls.degree_four' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o NormAudit.olean NormAudit.lean
+'ConstructionAudit.NormAudit.mul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.NormAudit.star_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.NormAudit.mul_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.NormAudit.mul_scalar_comm' depends on axioms: [propext]
+'ConstructionAudit.NormAudit.scalar_mul_scalar' depends on axioms: [propext]
+'ConstructionAudit.NormAudit.norm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.NormAudit.norm_star' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.norm_gen' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.norm_factor' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.star_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.NormAudit.star_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.NormAudit.mul_ident' depends on axioms: [propext]
+'ConstructionAudit.NormAudit.ident_mul' depends on axioms: [propext]
+'ConstructionAudit.NormAudit.gen_inverse_up_to_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.NormAudit.norm_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.NormAudit.sq_nonneg' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.enorm_double' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.enorm_nonneg' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.enorm_zero' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.norm_pos' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.trace_identity' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.trace_factorization' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.word_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.NormAudit.square_divides' depends on axioms: [propext]
+'ConstructionAudit.NormAudit.remainder_pos' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.even_norm_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.NormAudit.five_cancel' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.five_pow_cancel' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.five_not_dvd_pow_two' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.positive_factors' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.power_bound' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.NormAudit.word_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.NormAudit.word_bound_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.NormAudit.word_length_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o ModTwo.olean ModTwo.lean
+'ModTwoAudit.residue' depends on axioms: [propext, Quot.sound]
+'ModTwoAudit.bit_add' depends on axioms: [propext, Quot.sound]
+'ModTwoAudit.bit_sub' depends on axioms: [propext, Quot.sound]
+'ModTwoAudit.bit_mul' depends on axioms: [propext, Quot.sound]
+'ModTwoAudit.reduce_mul' depends on axioms: [propext, Quot.sound]
+'ModTwoAudit.act_factor' depends on axioms: [propext]
+'ModTwoAudit.act_mul' does not depend on any axioms
+'ModTwoAudit.act_add' does not depend on any axioms
+'ModTwoAudit.act_zero' does not depend on any axioms
+'ModTwoAudit.act_one' does not depend on any axioms
+'ModTwoAudit.pole_inv' depends on axioms: [propext]
+'ModTwoAudit.pole_ne' depends on axioms: [propext]
+'ModTwoAudit.pole_distinct' depends on axioms: [propext]
+'ModTwoAudit.op_kernel' depends on axioms: [propext]
+'ModTwoAudit.op_range' depends on axioms: [propext]
+'ModTwoAudit.op_other' depends on axioms: [propext]
+'ModTwoAudit.act_cons' depends on axioms: [propext, Quot.sound]
+'ModTwoAudit.pole_attained' depends on axioms: [propext, Quot.sound]
+'ModTwoAudit.act_zero_input' does not depend on any axioms
+'ModTwoAudit.line_image' depends on axioms: [propext, Quot.sound]
+'ModTwoAudit.word_nonzero' depends on axioms: [propext, Quot.sound]
+'ModTwoAudit.bit_false' depends on axioms: [propext, Quot.sound]
+'ModTwoAudit.reduce_eq_zero' depends on axioms: [propext, Quot.sound]
+'ModTwoAudit.word_not_all_even' depends on axioms: [propext, Quot.sound]
+'ModTwoAudit.no_even_scalar' depends on axioms: [propext, Quot.sound]
+'ModTwoAudit.no_signed_power' depends on axioms: [propext, Quot.sound]
++ lean -j4 -DwarningAsError=true -o WordAudit.olean WordAudit.lean
+'ConstructionAudit.same_word' depends on axioms: [propext]
+'ConstructionAudit.odd_word' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.reduced_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.reduced_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.choose_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.order_bound' depends on axioms: [propext, Quot.sound]
++ lean -j4 -DwarningAsError=true -o Generators.olean Generators.lean
+'ConstructionAudit.half' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.generator_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.generator_labels' depends on axioms: [propext, Quot.sound]
+'ConstructionAudit.reverse_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConstructionAudit.simultaneous_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o Basic.olean Basic.lean
+equations:
+theorem Direct.red.eq_1 : ∀ (m : Int) (x : ConstructionAudit.NormAudit.Q),
+  Direct.red m x = (x.fst % m, x.snd.fst % m, x.snd.snd.fst % m, x.snd.snd.snd % m)
+'Direct.Valid' does not depend on any axioms
+'Direct.image' does not depend on any axioms
++ lean -j4 -DwarningAsError=true -o Frame.olean Frame.lean
+equations:
+theorem Direct.Oriented.eq_1 : ∀ {V : Type} (F : Direct.Frame V) (v : V), Direct.Oriented F v [] = True
+theorem Direct.Oriented.eq_2 : ∀ {V : Type} (F : Direct.Frame V) (v : V) (a : ConstructionAudit.NormAudit.Step)
+  (L : List ConstructionAudit.NormAudit.Step),
+  Direct.Oriented F v (a :: L) = (a.snd = F.side v ∧ Direct.Oriented F (F.step v a.fst) L)
+'Direct.Frame' does not depend on any axioms
+'Direct.run' does not depend on any axioms
+'Direct.Oriented' does not depend on any axioms
++ lean -j4 -DwarningAsError=true -o Residues.olean Residues.lean
+'Direct.large' depends on axioms: [propext, Quot.sound]
+'Direct.mod_sub' depends on axioms: [propext]
+'Direct.mod_mul' depends on axioms: [propext]
+'Direct.mod_add' depends on axioms: [propext]
+'Direct.mod_diff' depends on axioms: [propext]
+'Direct.red_iff' depends on axioms: [propext]
+'Direct.red_red' depends on axioms: [propext]
+'Direct.red_mul' depends on axioms: [propext]
+'Direct.red_norm' depends on axioms: [propext]
+'Direct.red_scalar' depends on axioms: [propext]
+'Direct.scalar_norm' depends on axioms: [propext]
+'Direct.scale_coords' depends on axioms: [propext]
+'Direct.cancel_const' depends on axioms: [propext, Quot.sound]
+'Direct.cancel_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.norm_unit' depends on axioms: [propext, Quot.sound]
++ lean -j4 -DwarningAsError=true -o Boxes.olean Boxes.lean
+'Direct.cart_mem' depends on axioms: [propext, Quot.sound]
+'Direct.cart_length' depends on axioms: [propext]
+'Direct.cart_nd' depends on axioms: [propext, Quot.sound]
+'Direct.box_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o Scalars.olean Scalars.lean
+'Direct.scale_side' depends on axioms: [propext]
+'Direct.scale_unique' depends on axioms: [propext, Quot.sound]
++ lean -j4 -DwarningAsError=true -o BoxesBound.olean BoxesBound.lean
+'Direct.order_of_injection' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o OrderBound.olean OrderBound.lean
+'Direct.image_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.image_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.vertex_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.exists_vertex' depends on axioms: [propext, Quot.sound]
+'Direct.finite_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o Moves.olean Moves.lean
+'Direct.side' does not depend on any axioms
+'Direct.norm_side' depends on axioms: [propext]
+'Direct.half_mod' depends on axioms: [propext, Quot.sound]
+'Direct.right_red' depends on axioms: [propext]
+'Direct.left_red' depends on axioms: [propext]
+'Direct.turn' depends on axioms: [propext]
+'Direct.turn_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.turn_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.move_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.move_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.move_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.forward_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.move_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o Closure.olean Closure.lean
+'Direct.weight' does not depend on any axioms
+'Direct.cost' does not depend on any axioms
+'Direct.turn_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.step_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.run_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.pair_cost' does not depend on any axioms
+'Direct.cost_even' depends on axioms: [propext, Quot.sound]
+'Direct.exact_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.scalar_of_red' depends on axioms: [propext]
++ lean -j4 -DwarningAsError=true -o FrameGraph.olean FrameGraph.lean
+'Direct.frame_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o Circuits.olean Circuits.lean
+'Direct.translate_indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.run_side' depends on axioms: [propext, Quot.sound]
+'Direct.run_even' depends on axioms: [propext, Quot.sound]
+'Direct.spell_length' depends on axioms: [propext, Quot.sound]
+'Direct.spell_reduced' depends on axioms: [propext, Quot.sound]
+'Direct.spell_oriented' depends on axioms: [propext, Quot.sound]
+'Direct.spell_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.distinct_labels' depends on axioms: [propext, Quot.sound]
+'Direct.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o DirectFamily.olean DirectFamily.lean
+'Direct.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.at_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.strict_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.family_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.cubic_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.unconditional_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o Leading.olean Leading.lean
+'Direct.level' depends on axioms: [propext]
+'Direct.height' depends on axioms: [propext]
+'Direct.small_bits' depends on axioms: [propext, Quot.sound]
+'Direct.fitted' depends on axioms: [propext, Quot.sound]
+'Direct.refined_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.refined_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.finite_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.sq_pow' depends on axioms: [propext, Quot.sound]
+'Direct.log_small' depends on axioms: [propext, Quot.sound]
+'Direct.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.rational_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true -o Checks.olean Checks.lean
+'Direct.missing_half' depends on axioms: [propext]
+'Direct.opposite_scales' does not depend on any axioms
+'Direct.sample' does not depend on any axioms
+'Direct.labels' depends on axioms: [propext]
+'Direct.sample_check' depends on axioms: [propext, Quot.sound]
++ lean -j4 -DwarningAsError=true Statements.lean
+def Direct.red : Int → ConstructionAudit.NormAudit.Q → ConstructionAudit.NormAudit.Q :=
+fun m x => (x.fst % m, x.snd.fst % m, x.snd.snd.fst % m, x.snd.snd.snd % m)
+def Direct.Valid : Nat → ConstructionAudit.NormAudit.Q → Prop :=
+fun d x =>
+  Box (5 ^ d) x ∧ (ConstructionAudit.NormAudit.norm x % 5 ^ d = 1 ∨ ConstructionAudit.NormAudit.norm x % 5 ^ d = 2)
+def Direct.Scale : Nat → Int → Prop :=
+fun d s => 0 ≤ s ∧ s < 5 ^ d ∧ (s % 5 = 1 ∨ s % 5 = 2)
+def Direct.image : (d : Nat) → Vertex d → Int → ConstructionAudit.NormAudit.Q :=
+fun d v s => red (5 ^ d) (ConstructionAudit.NormAudit.mul (ConstructionAudit.NormAudit.scalar s) v.val)
+def Direct.turn : Int → Bool → Fin 3 → ConstructionAudit.NormAudit.Q :=
+fun b rev i =>
+  if rev = true then
+    ConstructionAudit.NormAudit.mul (ConstructionAudit.NormAudit.star (ConstructionAudit.NormAudit.gen i))
+      (ConstructionAudit.NormAudit.scalar b)
+  else ConstructionAudit.NormAudit.gen i
+def StageZero.IntervalLower.FamilyAt : Nat → Prop :=
+fun t =>
+  ∃ n A,
+    ListForm.simple A ∧
+      (∀ (v : Fin n), ListForm.degree A v = 3) ∧ StageZero.Tunable.highFor A (t - 1) ∧ n ^ 4 < 2500 ^ 4 * 2 ^ (3 * t)
+def StageZero.IntervalLower.CubicFamily : Prop :=
+∀ (t : Nat), 3 ≤ t → StageZero.IntervalLower.FamilyAt t
+def StageZero.IntervalLower.Forces : Nat → Nat → Prop :=
+fun t r =>
+  ∀ (n : Nat) (A : ListForm.Graph n),
+    ListForm.simple A →
+      (∀ (v : Fin n), 3 ≤ ListForm.degree A v) →
+        StageZero.Tunable.highFor A (t - 1) →
+          ∃ e, 2 ≤ e ∧ StageZero.Flexible.meets A (StageZero.Tunable.interval (2 ^ e) r)
+def StageZero.IntervalLower.LeastGirth : Nat → Nat → Prop :=
+fun r t => 3 ≤ t ∧ StageZero.IntervalLower.Forces t r ∧ ∀ (s : Nat), 3 ≤ s → StageZero.IntervalLower.Forces s r → t ≤ s
+def StageZero.Tunable.cutoff : Nat → Nat :=
+fun r => 2048 * StageZero.Tunable.blocks r
+def StageZero.Tunable.bits : Nat → Nat :=
+fun r => r.log2 + 1
+def StageZero.Tunable.interval : Nat → Nat → List Nat :=
+fun N r => List.filter (fun k => decide (N ≤ k ∧ k % 2 = 0)) (List.range (N ^ r + 1))
+def StageZero.Flexible.meets : {n : Nat} → ListForm.Graph n → List Nat → Prop :=
+fun {n} A ks =>
+  ∃ R,
+    (∀ (i : Fin ks.length), ListForm.circuit A (R i) ∧ (R i).length = ks.get i) ∧
+      (∀ (i j : Fin ks.length), i ≠ j → ∀ (p : Nat × Nat), p ∈ ListForm.edges (R i) → ¬p ∈ ListForm.edges (R j)) ∧
+        ((∀ (v : Fin n), ListForm.degree A v = 3) → ∀ (i j : Fin ks.length), i ≠ j → ∀ (v : Fin n), v ∈ R i → ¬v ∈ R j)
+def ListForm.circuit : {n : Nat} → ListForm.Graph n → List (Fin n) → Prop :=
+fun {n} A L => L.Nodup ∧ ∀ (i : Fin L.length), A (L.get i) (L.get (ListForm.successor L.length i)) = true
+def StageZero.Tunable.highFor : {n : Nat} → ListForm.Graph n → Nat → Prop :=
+fun {n} A t => ∀ (xs : List (Fin n)), ListForm.circuit A xs → 3 ≤ xs.length → t < xs.length
+Direct.image_injective {d : Nat} (hd : 0 < d) (v w : Vertex d) (s t : Int) (hs : Scale d s) (ht : Scale d t)
+  (eq : image d v s = image d w t) : v = w ∧ s = t
+'Direct.image_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Direct.vertex_order {d : Nat} (hd : 0 < d) (vs : List (Vertex d)) (nd : vs.Nodup) : 2 * vs.length ≤ 5 * (5 ^ d) ^ 3
+'Direct.vertex_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Direct.move_back {d : Nat} {b : Int} (hd : 0 < d) (hb : 2 * b = 1 + 5 ^ d) (v : Vertex d) (i : Fin 3) :
+  move hd hb (move hd hb v i) i = v
+'Direct.move_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+Direct.translate_indexed {V : Type} {n : Nat} (F : Frame V) (f : Fin n → V) (inj : ∀ (i j : Fin n), f i = f j → i = j)
+  (A : ListForm.Graph n) (edge : ∀ (i j : Fin n), A i j = true ↔ ∃ c, F.step (f i) c = f j) (X : List (Fin n))
+  (cx : ListForm.circuit A X) (long : 3 ≤ X.length) :
+  ∃ a ell,
+    (∀ (i : Fin X.length), (a i).snd = F.side (f (X.get i))) ∧
+      (∀ (i : Fin X.length), F.step (f (X.get i)) (a i).fst = f (X.get (ListForm.successor X.length i))) ∧
+        (∀ (i : Fin X.length), (a i).fst ≠ (a (ListForm.successor X.length i)).fst) ∧
+          let start := ⟨0, ⋯⟩;
+          let L := spell a start X.length;
+          L.length = X.length ∧
+            L.length = 2 * ell ∧
+              ModTwoAudit.Reduced L ∧ Oriented F (f (X.get start)) L ∧ run F (f (X.get start)) L = f (X.get start)
+'Direct.translate_indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Direct.exact_closure {d : Nat} {b : Int} (hd : 0 < d) (hb : 2 * b = 1 + 5 ^ d) (v : Vertex d)
+  (L : List ConstructionAudit.NormAudit.Step) (ell : Nat) (ori : Oriented (actual hd hb) v L)
+  (closed : run (actual hd hb) v L = v) (hlen : L.length = 2 * ell) :
+  red (5 ^ d) (ConstructionAudit.NormAudit.word L) = red (5 ^ d) (ConstructionAudit.NormAudit.scalar (2 ^ ell))
+'Direct.exact_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Direct.construct (d : Nat) (hd : 0 < d) (b : Int) (hb : 2 * b = 1 + 5 ^ d) :
+  ∃ n A f,
+    (∀ (i j : Fin n), f i = f j → i = j) ∧
+      (∀ (v : Vertex d), ∃ i, f i = v) ∧
+        (∀ (i j : Fin n), A i j = true ↔ ∃ c, move hd hb (f i) c = f j) ∧
+          ListForm.simple A ∧
+            (∀ (v : Fin n), ListForm.degree A v = 3) ∧
+              2 * n ≤ 5 * (5 ^ d) ^ 3 ∧
+                ∀ (X : List (Fin n)),
+                  ListForm.circuit A X →
+                    3 ≤ X.length →
+                      ∃ L ell,
+                        L.length = X.length ∧
+                          L.length = 2 * ell ∧
+                            ModTwoAudit.Reduced L ∧
+                              red (5 ^ d) (ConstructionAudit.NormAudit.word L) =
+                                red (5 ^ d) (ConstructionAudit.NormAudit.scalar (2 ^ ell))
+'Direct.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Direct.at_modulus (d : Nat) (hd : 0 < d) :
+  ∃ n A,
+    ListForm.simple A ∧
+      (∀ (v : Fin n), ListForm.degree A v = 3) ∧
+        2 * n ≤ 5 * (5 ^ d) ^ 3 ∧
+          ∀ (X : List (Fin n)),
+            ListForm.circuit A X →
+              3 ≤ X.length →
+                ∃ L ell,
+                  L ≠ [] ∧
+                    L.length = X.length ∧
+                      L.length = 2 * ell ∧
+                        ModTwoAudit.Reduced L ∧
+                          ConstructionAudit.NormAudit.scalarMod (5 ^ d) (ConstructionAudit.NormAudit.word L)
+'Direct.at_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Direct.strict_family (t : Nat) :
+  ∃ n A,
+    ListForm.simple A ∧
+      (∀ (v : Fin n), ListForm.degree A v = 3) ∧ StageZero.Tunable.highFor A t ∧ n ^ 4 < 2500 ^ 4 * 2 ^ (3 * t)
+'Direct.strict_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Direct.family_at (t : Nat) : StageZero.IntervalLower.FamilyAt t
+'Direct.family_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+Direct.cubic_family : StageZero.IntervalLower.CubicFamily
+'Direct.cubic_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Direct.necessary {t r : Nat} (ht : 3 ≤ t) (hr : 2 ≤ r) (suff : StageZero.IntervalLower.Forces t r) :
+  t ^ (8 * r) < 10000 ^ 4 * 2 ^ (3 * t)
+'Direct.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Direct.unconditional_sandwich {r : Nat} (hr : 8 ≤ r) :
+  ∃ t, StageZero.IntervalLower.LeastGirth r t ∧ 8 * r * (r.log2 + 1) < 3 * t ∧ t ≤ StageZero.Tunable.cutoff r + 1
+'Direct.unconditional_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+Direct.refined_sandwich {r : Nat} (hr : 8 ≤ r) :
+  ∃ t,
+    StageZero.IntervalLower.LeastGirth r t ∧
+      8 * r * (r.log2 + 1) < 3 * t ∧
+        t ≤
+          2048 *
+              ((2 * r * (26 + StageZero.Tunable.bits r + StageZero.Tunable.bits (StageZero.Tunable.bits r)) + 526) /
+                511) +
+            1
+'Direct.refined_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+Direct.rational_sandwich (p q : Nat) (_hq : 0 < q) (h : 4096 * q < 511 * p) :
+  ∃ R,
+    ∀ (r : Nat),
+      R ≤ r → ∃ t, StageZero.IntervalLower.LeastGirth r t ∧ 8 * r * (r.log2 + 1) < 3 * t ∧ q * t ≤ p * r * r.log2
+'Direct.rational_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j4 -DwarningAsError=true WordCheck.lean
+Replayed module NormAudit, 97 safe constants
+Replayed module ModTwo, 75 safe constants
+Replayed module WordAudit, 8 safe constants
+Replayed module Generators, 18 safe constants
+All 4 project modules rechecked
+Checked 198 safe constants, skipping 124 unsafe/partial auxiliaries
+Rechecked ConstructionAudit.NormAudit.mul_assoc
+Rechecked ConstructionAudit.NormAudit.star_mul
+Rechecked ConstructionAudit.NormAudit.mul_star
+Rechecked ConstructionAudit.NormAudit.mul_scalar_comm
+Rechecked ConstructionAudit.NormAudit.scalar_mul_scalar
+Rechecked ConstructionAudit.NormAudit.norm_mul
+Rechecked ConstructionAudit.NormAudit.norm_star
+Rechecked ConstructionAudit.NormAudit.norm_gen
+Rechecked ConstructionAudit.NormAudit.norm_factor
+Rechecked ConstructionAudit.NormAudit.star_star
+Rechecked ConstructionAudit.NormAudit.star_mul_self
+Rechecked ConstructionAudit.NormAudit.mul_ident
+Rechecked ConstructionAudit.NormAudit.ident_mul
+Rechecked ConstructionAudit.NormAudit.gen_inverse_up_to_two
+Rechecked ConstructionAudit.NormAudit.norm_word
+Rechecked ConstructionAudit.NormAudit.sq_nonneg
+Rechecked ConstructionAudit.NormAudit.enorm_double
+Rechecked ConstructionAudit.NormAudit.enorm_nonneg
+Rechecked ConstructionAudit.NormAudit.enorm_zero
+Rechecked ConstructionAudit.NormAudit.norm_pos
+Rechecked ConstructionAudit.NormAudit.trace_identity
+Rechecked ConstructionAudit.NormAudit.trace_factorization
+Rechecked ConstructionAudit.NormAudit.word_factorization
+Rechecked ConstructionAudit.NormAudit.square_divides
+Rechecked ConstructionAudit.NormAudit.remainder_pos
+Rechecked ConstructionAudit.NormAudit.even_norm_word
+Rechecked ConstructionAudit.NormAudit.five_cancel
+Rechecked ConstructionAudit.NormAudit.five_pow_cancel
+Rechecked ConstructionAudit.NormAudit.five_not_dvd_pow_two
+Rechecked ConstructionAudit.NormAudit.positive_factors
+Rechecked ConstructionAudit.NormAudit.power_bound
+Rechecked ConstructionAudit.NormAudit.word_bound
+Rechecked ConstructionAudit.NormAudit.word_bound_nat
+Rechecked ConstructionAudit.NormAudit.word_length_gt
+Rechecked ModTwoAudit.residue
+Rechecked ModTwoAudit.bit_add
+Rechecked ModTwoAudit.bit_sub
+Rechecked ModTwoAudit.bit_mul
+Rechecked ModTwoAudit.reduce_mul
+Rechecked ModTwoAudit.act_factor
+Rechecked ModTwoAudit.act_mul
+Rechecked ModTwoAudit.act_add
+Rechecked ModTwoAudit.act_zero
+Rechecked ModTwoAudit.act_one
+Rechecked ModTwoAudit.pole_inv
+Rechecked ModTwoAudit.pole_ne
+Rechecked ModTwoAudit.pole_distinct
+Rechecked ModTwoAudit.op_kernel
+Rechecked ModTwoAudit.op_range
+Rechecked ModTwoAudit.op_other
+Rechecked ModTwoAudit.act_cons
+Rechecked ModTwoAudit.pole_attained
+Rechecked ModTwoAudit.act_zero_input
+Rechecked ModTwoAudit.line_image
+Rechecked ModTwoAudit.word_nonzero
+Rechecked ModTwoAudit.bit_false
+Rechecked ModTwoAudit.reduce_eq_zero
+Rechecked ModTwoAudit.word_not_all_even
+Rechecked ModTwoAudit.no_even_scalar
+Rechecked ModTwoAudit.no_signed_power
+Rechecked ConstructionAudit.same_word
+Rechecked ConstructionAudit.odd_word
+Rechecked ConstructionAudit.reduced_bound
+Rechecked ConstructionAudit.reduced_length
+Rechecked ConstructionAudit.choose_scale
+Rechecked ConstructionAudit.order_bound
+Rechecked ConstructionAudit.half
+Rechecked ConstructionAudit.generator_inverse
+Rechecked ConstructionAudit.generator_labels
+Rechecked ConstructionAudit.reverse_control
+Rechecked ConstructionAudit.simultaneous_scale
+Uses axiom propext
+Uses axiom Quot.sound
+Uses axiom Classical.choice
+PASS WordAudit
++ lean -j4 -DwarningAsError=true DirectReplay.lean
+Replayed module HighGirth, 4244 safe constants
+Replayed module FlexibleWindow, 44 safe constants
+Replayed module Examples, 43 safe constants
+Replayed module Selector, 51 safe constants
+Replayed module NormAudit, 97 safe constants
+Replayed module ModTwo, 75 safe constants
+Replayed module WordAudit, 8 safe constants
+Replayed module Generators, 18 safe constants
+Replayed module Basic, 7 safe constants
+Replayed module Residues, 24 safe constants
+Replayed module Scalars, 6 safe constants
+Replayed module Boxes, 19 safe constants
+Replayed module Simultaneous, 72 safe constants
+Replayed module Tunable, 46 safe constants
+Replayed module IntervalLower, 77 safe constants
+Replayed module BoxesBound, 2 safe constants
+Replayed module OrderBound, 7 safe constants
+Replayed module FamilyReduction, 28 safe constants
+Replayed module Frame, 28 safe constants
+Replayed module FrameGraph, 1 safe constants
+Replayed module Circuits, 30 safe constants
+Replayed module Moves, 20 safe constants
+Replayed module Closure, 19 safe constants
+Replayed module DirectFamily, 8 safe constants
+Replayed module Leading, 39 safe constants
+Replayed module Checks, 7 safe constants
+Replayed module Controls, 5 safe constants
+All 27 project modules rechecked
+Checked 5025 safe constants, skipping 974 unsafe/partial auxiliaries
+Rechecked RawLog.power
+Rechecked RawLog.packing
+Rechecked ListForm.robust
+Rechecked ListForm.family
+Rechecked Reader.deficit_check
+Rechecked Reader.family_check
+Rechecked StageZero.Pack.Sophie.dichotomy
+Rechecked StageZero.Flexible.raw
+Rechecked StageZero.Selector.raw
+Rechecked StageZero.Selector.resilient
+Rechecked StageZero.Scale.improved
+Rechecked StageZero.Simultaneous.in_powers
+Rechecked StageZero.Simultaneous.in_evens
+Rechecked StageZero.Simultaneous.raw
+Rechecked StageZero.Simultaneous.flexible
+Rechecked StageZero.Tunable.membership
+Rechecked StageZero.Tunable.raw_criterion
+Rechecked StageZero.Tunable.raw
+Rechecked StageZero.IntervalLower.forget
+Rechecked StageZero.IntervalLower.length_le
+Rechecked StageZero.IntervalLower.different
+Rechecked StageZero.IntervalLower.reverse_pair
+Rechecked StageZero.IntervalLower.at_edge
+Rechecked StageZero.IntervalLower.wrap
+Rechecked StageZero.IntervalLower.prev_step
+Rechecked StageZero.IntervalLower.two_sides
+Rechecked StageZero.IntervalLower.incident
+Rechecked StageZero.IntervalLower.common_degree
+Rechecked StageZero.IntervalLower.disjoint
+Rechecked StageZero.IntervalLower.pair_iff
+Rechecked StageZero.IntervalLower.step_prev
+Rechecked StageZero.IntervalLower.edges_nodup
+Rechecked StageZero.IntervalLower.meets_iff
+Rechecked StageZero.IntervalLower.packing_sum
+Rechecked StageZero.IntervalLower.through_first
+Rechecked StageZero.IntervalLower.through_step
+Rechecked StageZero.IntervalLower.sum_last
+Rechecked StageZero.IntervalLower.through_count
+Rechecked StageZero.IntervalLower.through_exact
+Rechecked StageZero.IntervalLower.endpoints
+Rechecked StageZero.IntervalLower.request
+Rechecked StageZero.IntervalLower.exact_cost
+Rechecked StageZero.IntervalLower.sharpened
+Rechecked StageZero.IntervalLower.enumeration
+Rechecked StageZero.IntervalLower.interval_order
+Rechecked StageZero.IntervalLower.lower
+Rechecked StageZero.IntervalLower.upper
+Rechecked StageZero.IntervalLower.comparison
+Rechecked StageZero.IntervalLower.floor_bound
+Rechecked StageZero.IntervalLower.logarithmic
+Rechecked StageZero.IntervalLower.least_exists
+Rechecked StageZero.IntervalLower.sandwich
+Rechecked StageZero.IntervalLower.Controls.first_interval
+Rechecked StageZero.IntervalLower.Controls.short_walks
+Rechecked StageZero.IntervalLower.Controls.degree_four
+Rechecked ConstructionAudit.NormAudit.mul_assoc
+Rechecked ConstructionAudit.NormAudit.star_mul
+Rechecked ConstructionAudit.NormAudit.mul_star
+Rechecked ConstructionAudit.NormAudit.mul_scalar_comm
+Rechecked ConstructionAudit.NormAudit.scalar_mul_scalar
+Rechecked ConstructionAudit.NormAudit.norm_mul
+Rechecked ConstructionAudit.NormAudit.norm_star
+Rechecked ConstructionAudit.NormAudit.norm_gen
+Rechecked ConstructionAudit.NormAudit.norm_factor
+Rechecked ConstructionAudit.NormAudit.star_star
+Rechecked ConstructionAudit.NormAudit.star_mul_self
+Rechecked ConstructionAudit.NormAudit.mul_ident
+Rechecked ConstructionAudit.NormAudit.ident_mul
+Rechecked ConstructionAudit.NormAudit.gen_inverse_up_to_two
+Rechecked ConstructionAudit.NormAudit.norm_word
+Rechecked ConstructionAudit.NormAudit.sq_nonneg
+Rechecked ConstructionAudit.NormAudit.enorm_double
+Rechecked ConstructionAudit.NormAudit.enorm_nonneg
+Rechecked ConstructionAudit.NormAudit.enorm_zero
+Rechecked ConstructionAudit.NormAudit.norm_pos
+Rechecked ConstructionAudit.NormAudit.trace_identity
+Rechecked ConstructionAudit.NormAudit.trace_factorization
+Rechecked ConstructionAudit.NormAudit.word_factorization
+Rechecked ConstructionAudit.NormAudit.square_divides
+Rechecked ConstructionAudit.NormAudit.remainder_pos
+Rechecked ConstructionAudit.NormAudit.even_norm_word
+Rechecked ConstructionAudit.NormAudit.five_cancel
+Rechecked ConstructionAudit.NormAudit.five_pow_cancel
+Rechecked ConstructionAudit.NormAudit.five_not_dvd_pow_two
+Rechecked ConstructionAudit.NormAudit.positive_factors
+Rechecked ConstructionAudit.NormAudit.power_bound
+Rechecked ConstructionAudit.NormAudit.word_bound
+Rechecked ConstructionAudit.NormAudit.word_bound_nat
+Rechecked ConstructionAudit.NormAudit.word_length_gt
+Rechecked ModTwoAudit.residue
+Rechecked ModTwoAudit.bit_add
+Rechecked ModTwoAudit.bit_sub
+Rechecked ModTwoAudit.bit_mul
+Rechecked ModTwoAudit.reduce_mul
+Rechecked ModTwoAudit.act_factor
+Rechecked ModTwoAudit.act_mul
+Rechecked ModTwoAudit.act_add
+Rechecked ModTwoAudit.act_zero
+Rechecked ModTwoAudit.act_one
+Rechecked ModTwoAudit.pole_inv
+Rechecked ModTwoAudit.pole_ne
+Rechecked ModTwoAudit.pole_distinct
+Rechecked ModTwoAudit.op_kernel
+Rechecked ModTwoAudit.op_range
+Rechecked ModTwoAudit.op_other
+Rechecked ModTwoAudit.act_cons
+Rechecked ModTwoAudit.pole_attained
+Rechecked ModTwoAudit.act_zero_input
+Rechecked ModTwoAudit.line_image
+Rechecked ModTwoAudit.word_nonzero
+Rechecked ModTwoAudit.bit_false
+Rechecked ModTwoAudit.reduce_eq_zero
+Rechecked ModTwoAudit.word_not_all_even
+Rechecked ModTwoAudit.no_even_scalar
+Rechecked ModTwoAudit.no_signed_power
+Rechecked ConstructionAudit.same_word
+Rechecked ConstructionAudit.odd_word
+Rechecked ConstructionAudit.reduced_bound
+Rechecked ConstructionAudit.reduced_length
+Rechecked ConstructionAudit.choose_scale
+Rechecked ConstructionAudit.order_bound
+Rechecked ConstructionAudit.half
+Rechecked ConstructionAudit.generator_inverse
+Rechecked ConstructionAudit.generator_labels
+Rechecked ConstructionAudit.reverse_control
+Rechecked ConstructionAudit.simultaneous_scale
+Rechecked Direct.large
+Rechecked Direct.mod_sub
+Rechecked Direct.mod_mul
+Rechecked Direct.mod_add
+Rechecked Direct.mod_diff
+Rechecked Direct.red_iff
+Rechecked Direct.red_red
+Rechecked Direct.red_mul
+Rechecked Direct.red_norm
+Rechecked Direct.red_scalar
+Rechecked Direct.scalar_norm
+Rechecked Direct.scale_coords
+Rechecked Direct.cancel_const
+Rechecked Direct.cancel_left
+Rechecked Direct.norm_unit
+Rechecked Direct.cart_mem
+Rechecked Direct.cart_length
+Rechecked Direct.cart_nd
+Rechecked Direct.box_list
+Rechecked Direct.boxes
+Rechecked Direct.vertices
+Rechecked Direct.scales
+Rechecked Direct.scale_side
+Rechecked Direct.scale_unique
+Rechecked Direct.order_of_injection
+Rechecked Direct.image_norm
+Rechecked Direct.image_injective
+Rechecked Direct.vertex_order
+Rechecked Direct.exists_vertex
+Rechecked Direct.finite_vertices
+Rechecked Direct.norm_side
+Rechecked Direct.half_mod
+Rechecked Direct.right_red
+Rechecked Direct.left_red
+Rechecked Direct.turn_inverse
+Rechecked Direct.turn_norm
+Rechecked Direct.move_flip
+Rechecked Direct.move_val
+Rechecked Direct.move_back
+Rechecked Direct.forward_sep
+Rechecked Direct.move_sep
+Rechecked Direct.turn_factor
+Rechecked Direct.step_factor
+Rechecked Direct.run_product
+Rechecked Direct.pair_cost
+Rechecked Direct.cost_even
+Rechecked Direct.exact_closure
+Rechecked Direct.scalar_of_red
+Rechecked Direct.frame_graph
+Rechecked Direct.run_side
+Rechecked Direct.run_even
+Rechecked Direct.spell_length
+Rechecked Direct.spell_reduced
+Rechecked Direct.spell_oriented
+Rechecked Direct.spell_close
+Rechecked Direct.distinct_labels
+Rechecked Direct.translate_indexed
+Rechecked Direct.translate
+Rechecked Direct.construct
+Rechecked Direct.at_modulus
+Rechecked Direct.strict_family
+Rechecked Direct.family_at
+Rechecked Direct.cubic_family
+Rechecked Direct.necessary
+Rechecked Direct.unconditional_sandwich
+Rechecked Direct.small_bits
+Rechecked Direct.fitted
+Rechecked Direct.refined_upper
+Rechecked Direct.refined_sandwich
+Rechecked Direct.finite_coefficients
+Rechecked Direct.sq_pow
+Rechecked Direct.log_small
+Rechecked Direct.eventual
+Rechecked Direct.rational_sandwich
+Rechecked Direct.missing_half
+Rechecked Direct.opposite_scales
+Rechecked Direct.sample_check
+Uses axiom propext
+Uses axiom Quot.sound
+Uses axiom Classical.choice
+PASS Direct
+PASS clean extraction and kernel replay
