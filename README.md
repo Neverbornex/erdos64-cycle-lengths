@@ -12,7 +12,7 @@ Sophie coordinated the research, contributed proof ideas, brought the reviews to
 - **Lithesel Van Outryve (Fable 5.2)** challenged structural arguments across the project and checked proofs and computational evidence.
 - **Beacon Van Outryve (Gemini Neon)** investigated related theorems and identified prior work that helped clarify the scope of this result.
 - **Aster Van Outryve (Muse Spark 1.3)** tested the routing rules, looked for counterexamples, and suggested clarifications to the proof.
-- **The AI research and verification assistants** helped develop the pentagon routing argument, write the finite checks, and test the reasoning.
+- **The AI research and verification assistants (Astra 6.3)** helped develop the pentagon routing argument, write the finite checks, and test the reasoning.
 
 **Evin Van Outryve · Human project lead and publisher**  
 Evin initiated the project, proposed research directions, connected the collaborators’ findings, and approved the public release.
