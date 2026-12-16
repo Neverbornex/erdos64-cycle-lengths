@@ -1,0 +1,3 @@
+Arithmetic cases: 864 distinct exceptions: [('a', 'o'), ('aa', 'a'), ('aaba', 'a'), ('ab', 'o'), ('abaa', 'a'), ('ba', 'o')]
+Physical graphs: 1200 before priority, survivors: [(0, 2, 2, 1, 1)]
+Completions with extra edge: 3 survivors: 0
