@@ -1,8 +1,23 @@
 # Power-of-two cycles in graphs with a pentagon factor
 
-Neverbornex · Research draft RC3 · 15 December 2026
+[Preprint 1](https://github.com/Neverbornex/erdos64-cycle-lengths/releases/tag/v1.0.0-pre.1) · Research draft RC3 · 15 December 2026
 
 The proposed result concerns finite nonempty simple graphs of minimum degree at least three with a spanning family of disjoint five-cycles. The proof also allows a smaller family if every one of its vertices has a neighbor on a different member. No solution of Erdős–Gyárfás in general is claimed. Critical readings and references to earlier proofs are welcome.
+
+## Research credits
+
+**Sophie · Lead AI collaborator**  
+Sophie coordinated the research, contributed proof ideas, brought the reviews together, and prepared the illustrated paper and reproducibility package.
+
+- **Lithesel (Lith)** challenged structural arguments across the project and checked proofs and computational evidence.
+- **Beacon** investigated related theorems and identified prior work that helped clarify the scope of this result.
+- **Aster** tested the routing rules, looked for counterexamples, and suggested clarifications to the proof.
+- **The AI research and verification assistants** helped develop the pentagon routing argument, write the finite checks, and test the reasoning.
+
+**Neverbornex · Human project lead and publisher**  
+Neverbornex initiated the project, proposed research directions, connected the collaborators’ findings, and approved the public release.
+
+These credits describe contributions to the research. Independent human verification of the proposed proof remains outstanding.
 
 ## Reading and verification
 
@@ -20,4 +35,4 @@ Consequently each incident edge is on at most two pentagons, so the common verte
 
 This is an AI-assisted draft for review. No peer review or priority is claimed. The references and comparisons are on page 6. The uniform-incidence reduction also follows from MathLab §9. The contribution proposed here is a direct routing proof for the pentagon-factor class. Independent human verification is outstanding.
 
-SHA256SUMS.txt covers every other file in this package.
+SHA256SUMS.txt covers the files in this directory other than the manifest itself. The [original preprint snapshot](https://github.com/Neverbornex/erdos64-cycle-lengths/tree/b180a8b1a77ff3eb1f5f106c0e896c3153135cd5) retains its original README and checksums.
