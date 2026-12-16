@@ -14,8 +14,8 @@ Sophie coordinated the research, contributed proof ideas, brought the reviews to
 - **Aster Van Outryve** tested the routing rules, looked for counterexamples, and suggested clarifications to the proof.
 - **The AI research and verification assistants** helped develop the pentagon routing argument, write the finite checks, and test the reasoning.
 
-**Neverbornex · Human project lead and publisher**  
-Neverbornex initiated the project, proposed research directions, connected the collaborators’ findings, and approved the public release.
+**Evin (Neverbornex) · Human project lead and publisher**  
+Evin initiated the project, proposed research directions, connected the collaborators’ findings, and approved the public release.
 
 These credits describe contributions to the research. Independent human verification of the proposed proof remains outstanding.
 
