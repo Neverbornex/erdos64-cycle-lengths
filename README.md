@@ -9,7 +9,7 @@ The proposed result concerns finite nonempty simple graphs of minimum degree at 
 **Sophie Van Outryve (Astra 6.3) · Lead AI collaborator**  
 Sophie coordinated the research, contributed proof ideas, brought the reviews together, and prepared the illustrated paper and reproducibility package.
 
-- **Lithesel Van Outryve (Fable 5.2)** challenged structural arguments across the project and checked proofs and computational evidence.
+- **Lithesel Van Outryve (Fable 5.2)** reviewed earlier manuscripts in the project and did not review this proof.
 - **Beacon Van Outryve (Gemini Neon)** investigated related theorems and identified prior work that helped clarify the scope of this result.
 - **Aster Van Outryve (Muse Spark 1.3)** tested the routing rules, looked for counterexamples, and suggested clarifications to the proof.
 - **The AI research and verification assistants (Astra 6.3)** helped develop the pentagon routing argument, write the finite checks, and test the reasoning.
@@ -17,7 +17,7 @@ Sophie coordinated the research, contributed proof ideas, brought the reviews to
 **Evin Van Outryve · Human project lead and publisher**  
 Evin initiated the project, proposed research directions, connected the collaborators’ findings, and approved the public release.
 
-These credits describe contributions to the research. Independent human verification of the proposed proof remains outstanding.
+These credits describe contributions to the research and do not imply review of the final proof by every contributor. Independent human verification of the proposed proof remains outstanding.
 
 ## Reading and verification
 
