@@ -1,0 +1,33 @@
+@twice : ∀ {V : Type} {X : List V} {E : Edges V} {s : Side V} {L T : Nat} [inst : DecidableEq V],
+  Setup15 X E L →
+    ¬Square13 (induced E s) →
+      X.length < T ^ 7 →
+        T % 2 = 0 →
+          64 * (L ^ 3 * (mass X s + 2 * T)) ≤ X.length →
+            X.length < T ^ 7 ∧
+              ∃ f,
+                (∀ (i : Fin 2) (a : Fin T), f i a ∈ X ∧ s (f i a) = false) ∧
+                  (∀ (i : Fin 2) (a : Fin T), Adj E (f i a) (f i (next14 a))) ∧
+                    ∀ (i j : Fin 2) (a b : Fin T), f i a = f j b → i = j ∧ a = b
+@floorEndpoint : ∀ {V : Type} {X : List V} {E : Edges V} {L : Nat} [inst : DecidableEq V],
+  Setup15 X E L →
+    ∀ (c : Nat),
+      1 ≤ c →
+        c ≤ 64 →
+          ∃ H, cutoff16 (scale15 L) ≤ H ∧ L ≤ H ∧ c * (L ^ 3 * H ^ 2) ≤ X.length ∧ X.length < c * (L ^ 3 * (H + 1) ^ 2)
+@squareFree : ∀ {V : Type} {X : List V} {E : Edges V} {L : Nat} [inst : DecidableEq V],
+  Setup15 X E L →
+    ¬Cyclic14 X (Adj E) 4 →
+      ∃ H, 32 * (L ^ 3 * H ^ 2) ≤ X.length ∧ X.length < 32 * (L ^ 3 * (H + 1) ^ 2) ∧ AllThrough17 X E L H (EmptySide V)
+@masked : ∀ {V : Type} {X : List V} {E : Edges V} {s : Side V} {L : Nat} [inst : DecidableEq V],
+  Setup15 X E L →
+    ¬Square13 (induced E s) →
+      128 * (L ^ 3 * mass X s) ≤ X.length →
+        ∃ H,
+          64 * (L ^ 3 * H ^ 2) ≤ X.length ∧
+            X.length < 64 * (L ^ 3 * (H + 1) ^ 2) ∧
+              AllThrough17 X E L H s ∧ X.length < (2 * H) ^ 7 ∧ Prescribed16 X E s fun x => 2 * H
+'Erdos64.Expander.Check17.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Check17.floorEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Check17.squareFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Check17.masked' depends on axioms: [propext, Classical.choice, Quot.sound]

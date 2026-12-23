@@ -1,0 +1,209 @@
+def Erdos64.Expander.Growth17.LongSupply17 : {V : Type} → List V → Erdos64.Expander.Prune07.Edges V → Nat → Prop :=
+fun {V} X E L =>
+  ∀ (s : Erdos64.Expander.Prune07.Side V) (t : Nat),
+    ¬Erdos64.Expander.Passage13.Square13 (Erdos64.Expander.Prune07.induced E s) →
+      X.length < t ^ 7 →
+        t % 2 = 0 →
+          64 * (L ^ 3 * (Erdos64.Expander.Prune07.mass X s + t)) ≤ X.length →
+            ∃ p, Erdos64.Expander.Packing15.Ring15 X E t p ∧ Erdos64.Expander.Build09.Avoid s p
+def Erdos64.Expander.Growth17.AllThrough17 : {V : Type} →
+  List V → Erdos64.Expander.Prune07.Edges V → Nat → Nat → Erdos64.Expander.Prune07.Side V → Prop :=
+fun {V} X E L H s =>
+  ∃ m lengths,
+    Erdos64.Expander.Packing15.Prescribed16 X E s lengths ∧
+      (∀ (i j : Fin m), lengths i = lengths j → i = j) ∧
+        ∀ (t : Nat),
+          (∃ i, lengths i = t) ↔
+            Erdos64.Expander.Prune07.cutoff16 (Erdos64.Expander.Packing15.scale15 L) ≤ t ∧ t ≤ H ∧ t % 2 = 0
+def Erdos64.Expander.Growth17.OddCore17 : (V : Type) → [inst : DecidableEq V] → Nat → Prop :=
+fun V [DecidableEq V] J =>
+  ∀ (Y : List V) (F : Erdos64.Expander.Prune07.Edges V),
+    Erdos64.Expander.Prune07.NarrowHost Y F J →
+      ¬Erdos64.Expander.Growth17.TwoColour17 F →
+        ∃ K C,
+          Erdos64.Expander.Split11.Core11 Y F K C ∧
+            ∀ (a : V),
+              a ∈ K →
+                ∀ (b : V),
+                  b ∈ K →
+                    a ≠ b →
+                      ∀ (n : Nat),
+                        ∃ l,
+                          Erdos64.Expander.Passage13.Way F a b l ∧
+                            l ⊆ K ∧
+                              Erdos64.Expander.Passage13.cost13 l ≤ 64 * J ^ 4 ∧
+                                (n + Erdos64.Expander.Passage13.cost13 l) % 2 = 0
+structure Erdos64.Expander.Prune07.Simple {V : Type} (X : List V) (E : Erdos64.Expander.Prune07.Edges V) : Prop
+number of parameters: 3
+fields:
+  Erdos64.Expander.Prune07.Simple.vertices : X.Nodup
+  Erdos64.Expander.Prune07.Simple.ends : ∀ (e : V × V), e ∈ E → e.fst ∈ X ∧ e.snd ∈ X
+  Erdos64.Expander.Prune07.Simple.loopless : ∀ (e : V × V), e ∈ E → e.fst ≠ e.snd
+  Erdos64.Expander.Prune07.Simple.unique : List.Pairwise (fun e f => e ≠ f ∧ e ≠ f.swap) E
+constructor:
+  Erdos64.Expander.Prune07.Simple.mk {V : Type} {X : List V} {E : Erdos64.Expander.Prune07.Edges V} (vertices : X.Nodup)
+    (ends : ∀ (e : V × V), e ∈ E → e.fst ∈ X ∧ e.snd ∈ X) (loopless : ∀ (e : V × V), e ∈ E → e.fst ≠ e.snd)
+    (unique : List.Pairwise (fun e f => e ≠ f ∧ e ≠ f.swap) E) : Erdos64.Expander.Prune07.Simple X E
+structure Erdos64.Expander.Prune07.TwoConnected {V : Type} [DecidableEq V] (X : List V)
+  (E : Erdos64.Expander.Prune07.Edges V) : Prop
+number of parameters: 4
+fields:
+  Erdos64.Expander.Prune07.TwoConnected.size : 3 ≤ X.length
+  Erdos64.Expander.Prune07.TwoConnected.conn : Erdos64.Expander.Prune07.Connected X E
+  Erdos64.Expander.Prune07.TwoConnected.remove : ∀ (v : V),
+      v ∈ X →
+        Erdos64.Expander.Prune07.Connected (Erdos64.Expander.Prune07.keep X (Erdos64.Expander.Prune07.single v))
+          (Erdos64.Expander.Prune07.induced E (Erdos64.Expander.Prune07.single v))
+constructor:
+  Erdos64.Expander.Prune07.TwoConnected.mk {V : Type} [DecidableEq V] {X : List V}
+    {E : Erdos64.Expander.Prune07.Edges V} (size : 3 ≤ X.length) (conn : Erdos64.Expander.Prune07.Connected X E)
+    (remove :
+      ∀ (v : V),
+        v ∈ X →
+          Erdos64.Expander.Prune07.Connected (Erdos64.Expander.Prune07.keep X (Erdos64.Expander.Prune07.single v))
+            (Erdos64.Expander.Prune07.induced E (Erdos64.Expander.Prune07.single v))) :
+    Erdos64.Expander.Prune07.TwoConnected X E
+structure Erdos64.Expander.Prune07.Ready {V : Type} [DecidableEq V] (X : List V) (E : Erdos64.Expander.Prune07.Edges V)
+  (p q : Nat) : Prop
+number of parameters: 6
+fields:
+  Erdos64.Expander.Prune07.Ready.simple : Erdos64.Expander.Prune07.Simple X E
+  Erdos64.Expander.Prune07.Ready.sub : Erdos64.Expander.Prune07.Subcubic X E
+  Erdos64.Expander.Prune07.Ready.two : Erdos64.Expander.Prune07.TwoConnected X E
+  Erdos64.Expander.Prune07.Ready.expan : Erdos64.Expander.Prune07.Expands X E p q
+constructor:
+  Erdos64.Expander.Prune07.Ready.mk {V : Type} [DecidableEq V] {X : List V} {E : Erdos64.Expander.Prune07.Edges V}
+    {p q : Nat} (simple : Erdos64.Expander.Prune07.Simple X E) (sub : Erdos64.Expander.Prune07.Subcubic X E)
+    (two : Erdos64.Expander.Prune07.TwoConnected X E) (expan : Erdos64.Expander.Prune07.Expands X E p q) :
+    Erdos64.Expander.Prune07.Ready X E p q
+def Erdos64.Expander.Prune07.Expands : {V : Type} → List V → Erdos64.Expander.Prune07.Edges V → Nat → Nat → Prop :=
+fun {V} X E p q =>
+  ∀ (a : Erdos64.Expander.Prune07.Side V),
+    0 < Erdos64.Expander.Prune07.mass X a →
+      2 * Erdos64.Expander.Prune07.mass X a ≤ X.length →
+        q * Erdos64.Expander.Prune07.mass X a ≤ p * Erdos64.Expander.Prune07.cut E a
+def Erdos64.Expander.Prune07.cutoff16 : Nat → Nat :=
+fun L => 64 * (256 * L ^ 4) ^ 3
+def Erdos64.Expander.Prune07.deficiency : {V : Type} → List V → Erdos64.Expander.Prune07.Edges V → Nat :=
+fun {V} X E => 3 * X.length - 2 * List.length E
+def Erdos64.Expander.Prune07.induced : {V : Type} →
+  Erdos64.Expander.Prune07.Edges V → Erdos64.Expander.Prune07.Side V → List (V × V) :=
+fun {V} E r => List.filter (Erdos64.Expander.Prune07.remains r) E
+structure Erdos64.Expander.Packing15.Setup15 {V : Type} [DecidableEq V] (X : List V)
+  (E : Erdos64.Expander.Prune07.Edges V) (L : Nat) : Prop
+number of parameters: 5
+fields:
+  Erdos64.Expander.Packing15.Setup15.initial : Erdos64.Expander.Prune07.Ready X E (L ^ 3) 1
+  Erdos64.Expander.Packing15.Setup15.large : 8192 ≤ L
+  Erdos64.Expander.Packing15.Setup15.window : X.length ≤ 2 ^ L ∧ 2 ^ L < 2 * X.length
+  Erdos64.Expander.Packing15.Setup15.deficit : 10 * Erdos64.Expander.Prune07.deficiency X E ≤ X.length
+constructor:
+  Erdos64.Expander.Packing15.Setup15.mk {V : Type} [DecidableEq V] {X : List V} {E : Erdos64.Expander.Prune07.Edges V}
+    {L : Nat} (initial : Erdos64.Expander.Prune07.Ready X E (L ^ 3) 1) (large : 8192 ≤ L)
+    (window : X.length ≤ 2 ^ L ∧ 2 ^ L < 2 * X.length)
+    (deficit : 10 * Erdos64.Expander.Prune07.deficiency X E ≤ X.length) : Erdos64.Expander.Packing15.Setup15 X E L
+def Erdos64.Expander.Packing15.scale15 : Nat → Nat :=
+fun L => (63 * L + 49) / 50
+def Erdos64.Expander.Packing15.Prescribed16 : {V : Type} →
+  List V → Erdos64.Expander.Prune07.Edges V → Erdos64.Expander.Prune07.Side V → {m : Nat} → (Fin m → Nat) → Prop :=
+fun {V} X E s {m} lengths =>
+  ∃ f,
+    (∀ (i : Fin m) (a : Fin (lengths i)), f i a ∈ X ∧ s (f i a) = false) ∧
+      (∀ (i : Fin m) (a : Fin (lengths i)),
+          Erdos64.Expander.Prune07.Adj E (f i a) (f i (Erdos64.Expander.Rows14.next14 a))) ∧
+        ∀ (i j : Fin m) (a : Fin (lengths i)) (b : Fin (lengths j)), f i a = f j b → i = j ∧ ↑a = ↑b
+def Erdos64.Expander.Packing15.Family15 : {V : Type} → List V → Erdos64.Expander.Prune07.Edges V → Nat → Nat → Prop :=
+fun {V} X E m t =>
+  ∃ f,
+    (∀ (i : Fin m) (a : Fin t), f i a ∈ X) ∧
+      (∀ (i : Fin m) (a : Fin t), Erdos64.Expander.Prune07.Adj E (f i a) (f i (Erdos64.Expander.Rows14.next14 a))) ∧
+        ∀ (i j : Fin m) (a b : Fin t), f i a = f j b → i = j ∧ a = b
+def Erdos64.Expander.Packing15.Ring15 : {V : Type} → List V → Erdos64.Expander.Prune07.Edges V → Nat → List V → Prop :=
+fun {V} X E t p =>
+  3 ≤ t ∧ p.length = t ∧ p ⊆ X ∧ ∃ x y, Erdos64.Expander.Passage13.Way E x y p ∧ Erdos64.Expander.Prune07.Adj E y x
+def Erdos64.Expander.Rows14.Cyclic14 : {V : Type} → List V → (V → V → Prop) → Nat → Prop :=
+fun {V} X R n =>
+  3 ≤ n ∧
+    ∃ f,
+      (∀ (i : Fin n), f i ∈ X) ∧
+        (∀ (i j : Fin n), f i = f j → i = j) ∧ ∀ (i : Fin n), R (f i) (f (Erdos64.Expander.Rows14.next14 i))
+def Erdos64.Expander.Rows14.next14 : {n : Nat} → Fin n → Fin n :=
+fun {n} i => ⟨(↑i + 1) % n, ⋯⟩
+def Erdos64.Expander.Passage13.Square13 : {V : Type} → Erdos64.Expander.Prune07.Edges V → Prop :=
+fun {V} E =>
+  ∃ a b c d,
+    [a, b, c, d].Nodup ∧
+      Erdos64.Expander.Prune07.Adj E a b ∧
+        Erdos64.Expander.Prune07.Adj E b c ∧ Erdos64.Expander.Prune07.Adj E c d ∧ Erdos64.Expander.Prune07.Adj E d a
+def Erdos64.Expander.Choice06.alphabet : (n : Nat) → List (Fin n) :=
+fun n => List.ofFn id
+def Erdos64.Expander.Prune07.tally : {α : Type} → (α → Nat) → List α → Nat :=
+fun {α} f x =>
+  List.brecOn x fun x f_1 =>
+    (match (motive := (x : List α) → List.below x → Nat) x with
+      | [] => fun x => 0
+      | a :: t => fun x => f a + x.1)
+      f_1
+Erdos64.Expander.Growth17.oddCore17 : ∀ (V : Type) [inst : DecidableEq V] (J : Nat),
+  Erdos64.Expander.Growth17.OddCore17 V J
+'Erdos64.Expander.Growth17.oddCore17' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Erdos64.Expander.Growth17.long17 : ∀ {V : Type} {X : List V} {E : Erdos64.Expander.Prune07.Edges V} {L : Nat}
+  [inst : DecidableEq V], Erdos64.Expander.Packing15.Setup15 X E L → Erdos64.Expander.Growth17.LongSupply17 X E L
+'Erdos64.Expander.Growth17.long17' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Erdos64.Expander.Growth17.interval17 : ∀ {V : Type} {X : List V} {E : Erdos64.Expander.Prune07.Edges V} {L T : Nat}
+  [inst : DecidableEq V],
+  Erdos64.Expander.Packing15.Setup15 X E L →
+    ¬Erdos64.Expander.Passage13.Square13 E →
+      Erdos64.Expander.Prune07.cutoff16 L ≤ T →
+        T % 2 = 0 → 64 * (L ^ 3 * T) ≤ X.length → Erdos64.Expander.Rows14.Cyclic14 X (Erdos64.Expander.Prune07.Adj E) T
+'Erdos64.Expander.Growth17.interval17' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Erdos64.Expander.Growth17.prescribed17 : ∀ {V : Type} {X : List V} {E : Erdos64.Expander.Prune07.Edges V} {L : Nat}
+  [inst : DecidableEq V] {m : Nat} {s : Erdos64.Expander.Prune07.Side V},
+  Erdos64.Expander.Packing15.Setup15 X E L →
+    ¬Erdos64.Expander.Passage13.Square13 (Erdos64.Expander.Prune07.induced E s) →
+      ∀ (lengths : Fin m → Nat),
+        64 *
+              (L ^ 3 *
+                (Erdos64.Expander.Prune07.mass X s +
+                  Erdos64.Expander.Prune07.tally lengths (Erdos64.Expander.Choice06.alphabet m))) ≤
+            X.length →
+          (∀ (i : Fin m),
+              Erdos64.Expander.Prune07.cutoff16 (Erdos64.Expander.Packing15.scale15 L) ≤ lengths i ∧
+                lengths i % 2 = 0) →
+            Erdos64.Expander.Packing15.Prescribed16 X E s lengths
+'Erdos64.Expander.Growth17.prescribed17' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Erdos64.Expander.Growth17.together17 : ∀ {V : Type} {X : List V} {E : Erdos64.Expander.Prune07.Edges V} {L T : Nat}
+  [inst : DecidableEq V] {s : Erdos64.Expander.Prune07.Side V},
+  Erdos64.Expander.Packing15.Setup15 X E L →
+    ¬Erdos64.Expander.Passage13.Square13 (Erdos64.Expander.Prune07.induced E s) →
+      Erdos64.Expander.Prune07.cutoff16 (Erdos64.Expander.Packing15.scale15 L) ≤ T →
+        64 * (L ^ 3 * (Erdos64.Expander.Prune07.mass X s + T / 2 * T)) ≤ X.length →
+          Erdos64.Expander.Growth17.AllThrough17 X E L T s
+'Erdos64.Expander.Growth17.together17' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Erdos64.Expander.Growth17.alternative17 : ∀ {V : Type} {X : List V} {E : Erdos64.Expander.Prune07.Edges V} {L : Nat}
+  [inst : DecidableEq V],
+  Erdos64.Expander.Prune07.Simple X E →
+    (∀ (v : V), v ∈ X → Erdos64.Expander.Prune07.degree E v ≤ 3) →
+      Erdos64.Expander.Prune07.TwoConnected X E →
+        (∀ (a : Erdos64.Expander.Prune07.Side V),
+            0 < Erdos64.Expander.Prune07.mass X a →
+              2 * Erdos64.Expander.Prune07.mass X a ≤ X.length →
+                Erdos64.Expander.Prune07.mass X a ≤ L ^ 3 * Erdos64.Expander.Prune07.cut E a) →
+          8192 ≤ L →
+            X.length ≤ 2 ^ L ∧ 2 ^ L < 2 * X.length →
+              (10 * Erdos64.Expander.Prune07.mass X fun v => decide (Erdos64.Expander.Prune07.degree E v = 2)) ≤
+                  X.length →
+                Erdos64.Expander.Packing15.Family15 X E (X.length / (512 * L ^ 3)) 4 ∨
+                  ∃ s,
+                    128 * (L ^ 3 * Erdos64.Expander.Prune07.mass X s) ≤ X.length ∧
+                      ¬Erdos64.Expander.Passage13.Square13 (Erdos64.Expander.Prune07.induced E s) ∧
+                        ∀ (k : Nat) (lengths : Fin k → Nat),
+                          128 *
+                                (L ^ 3 *
+                                  Erdos64.Expander.Prune07.tally lengths (Erdos64.Expander.Choice06.alphabet k)) ≤
+                              X.length →
+                            (∀ (i : Fin k),
+                                Erdos64.Expander.Prune07.cutoff16 (Erdos64.Expander.Packing15.scale15 L) ≤ lengths i ∧
+                                  lengths i % 2 = 0) →
+                              Erdos64.Expander.Packing15.Prescribed16 X E s lengths
+'Erdos64.Expander.Growth17.alternative17' depends on axioms: [propext, Classical.choice, Quot.sound]

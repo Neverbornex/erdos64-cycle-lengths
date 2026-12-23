@@ -1,0 +1,51 @@
+Lean 4.19.0 / 6caaee842e9495688c1567e78c0e68dbb96942aa
+Fresh verification on x86_64 Linux / Python 3.12.16 / 23 December 2026
+All comparisons use the same source bytes as the earlier Windows builds.
+
+Full comparison against the internal stage records
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Rebuilt 25 modules
+Rebuilt 50 modules
+Rebuilt 75 modules
+Rebuilt 100 modules
+Rebuilt 125 modules
+Rebuilt 150 modules
+Rebuilt 154 modules
+charge 144 607 inspection passed
+move 145 611 inspection passed
+band 146 615 inspection passed
+reserve 144 607 inspection passed
+mixed 144 610 inspection passed
+climb 147 618 inspection passed
+bridge 150 633 inspection passed
+entry 151 637 inspection passed
+colour 152 643 inspection passed
+arcs 153 650 inspection passed
+Axiom classes [('', 23), ('Classical.choice', 1), ('propext', 71), ('propext, Classical.choice, Quot.sound', 336), ('propext, Quot.sound', 227)]
+all 154 658 inspection passed
+Consumer17 passed
+Trace17 passed
+PASS. Fresh Lean build and all comparison files matched.
+
+Public checker using check.py --build on the same proof sources
+Snapshot checks passed. 154 source modules and 658 recorded dependency reports.
+Compiling 10 of 154 Narrow07.lean
+Compiling 20 of 154 Tree08.lean
+Compiling 30 of 154 Batch09.lean
+Compiling 40 of 154 First09.lean
+Compiling 50 of 154 Directed10.lean
+Compiling 60 of 154 Account11.lean
+Compiling 70 of 154 Footprint11.lean
+Compiling 80 of 154 Hub12.lean
+Compiling 90 of 154 Region13.lean
+Compiling 100 of 154 Unit13.lean
+Compiling 110 of 154 Schedule13.lean
+Compiling 120 of 154 Parity14.lean
+Compiling 130 of 154 SweepB.lean
+Compiling 140 of 154 Universal16.lean
+Compiling 150 of 154 Bridge17.lean
+Compiling 154 of 154 Odd17.lean
+Matched all
+Matched Consumer17
+Matched Trace17
+Fresh Lean build and interface checks passed.

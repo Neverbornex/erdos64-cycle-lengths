@@ -1,0 +1,812 @@
+Cuts07 3d6ced76266fe4cbc75816044c556cc09eb922e516b1e4247f3e19634d3ce000
+'Erdos64.Expander.Prune07.mass_flip' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.mass_join' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.cut_flip' does not depend on any axioms
+'Erdos64.Expander.Prune07.ledger' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Prune07 d99ec5dcf507202e06d831f5fdb5a70337138977deaf3772b668e8aa55552d1b
+'Erdos64.Expander.Prune07.small_loss' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.crosses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+Induce07 e6b71dd2d4c49888f748bcd0fa8f8bfbe4d7a2395786e3b6e0177b72543799f1
+'Erdos64.Expander.Prune07.mem_keep' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.mem_induced' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.Simple.after' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.keep_twice' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.induced_twice' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.order' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.mass_mask' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.cut_induced' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.live_mask' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.small_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.Core.expand_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.Core.robust_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.Core.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Incidence07 986f1f4640c3852ef2beca9d03faf3b099739239615e49f21827bd40d67dc352
+'Erdos64.Expander.Prune07.tally_le' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.tally_lt' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.tally_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.bit_pos' does not depend on any axioms
+'Erdos64.Expander.Prune07.mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.live_le' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.lost_crossing' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.single_mass' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.incident_once' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.Simple.degree_cut' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.Subcubic.after' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.landing' depends on axioms: [propext, Quot.sound]
+Walk07 6b306c490ce6c00aa96bafdf7d75cd38a24b8b313c084d4acccbc6d03726131a
+'Erdos64.Expander.Prune07.Walk.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.Connected.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.connected_of_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.connected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.Robust.all' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Robust.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Two07 2a7d2dbd94b97c1d42232bcf2ed64997830925ad64a8ae28b85b41c990789a6b
+'Erdos64.Expander.Prune07.mask_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.two_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.Robust.delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.Robust.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.outside_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.TwoConnected.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.Core.two_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+Deficit07 97160458435c258272959d3742568edca31a14cf45d056eaedb7d632aee68f87
+'Erdos64.Expander.Prune07.tally_plus' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.tally_split' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.kept_count' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.volume' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Simple.handshake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.balance' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Subcubic.restrict' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.boundary' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.deficiency_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.deficiency_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.Core.deficiency_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Strong07 1b04a2514c6a2a50bfc6397cc1b7b37eed60d6edbf4126ad4b5879da1f18826e
+'Erdos64.Expander.Prune07.mass_union' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.cut_union' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.strong_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.prune_by_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.Step.combine' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Step.again' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.Step.again_by_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Scales07 3103d9010ca2f288f98b3e1e5405378d9765fb6d6f7e6fc3ae1e006d6ce7aa1c
+'Erdos64.Expander.Prune07.width16' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.cutoff_bounds16' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.band' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.window_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.gap' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.budget_powers' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.list_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Narrow07 a33dd8d45dea206ee12847b310b4efb7a042aa037130daadaa9b6d054bf6c344
+'Erdos64.Expander.Prune07.NarrowHost.prune_for' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.NarrowHost.candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.NarrowHost.lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.NarrowHost.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.NarrowHost.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Growth08 7fabf361011ff1e20b5f8705023e139ea1724b84f21478bf2afb53dbad3c9f37
+'Erdos64.Expander.Prune07.blocks08' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.passes08' depends on axioms: [propext, Classical.choice, Quot.sound]
+Layers08 0f7314d84c26dfa974e5e64794fdcd71928c79fc6d9d16c75bfc846e8d7aa42b
+'Erdos64.Expander.Prune07.shell_mass' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.shell_cut' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.shell_growth' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.layers_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cover08 565e80c936da788edb48443a3cf5c13579b66e7a4993397088dd555bf592d0d3
+'Erdos64.Expander.Prune07.complement_step' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.cover08' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.ball_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.filled08' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ranks08 847ec106785bb75aa650a1e505c65c66665eefb82685fdb9acbaf80921abbd9a
+'Erdos64.Expander.Prune07.first08' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.first_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.narrow_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.levels_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.short_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.narrow_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+Separator08 1e40f7b3191532e13bc0684ceaef530bc0013e90b3ddeb72552473c2cf39fd1d
+'Erdos64.Expander.Prune07.rim_mem' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.rim_length' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.Simple.rim' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.toggle_price' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.no_bypass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.covered_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Line08 3a77358b8bb8207e1b246e6051814b1250129fbfd70bb9035d6f012dac5637d1
+'Erdos64.Expander.Prune07.Line08.snoc' does not depend on any axioms
+'Erdos64.Expander.Prune07.Line08.map' does not depend on any axioms
+'Erdos64.Expander.Prune07.Line08.ends' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.Line08.shape' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.Line08.consecutive' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Line08.reaches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.FirstLevels.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.adj_host' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.survives08' depends on axioms: [propext]
+Climb08 6db5a65ed5d3a220158c0d47b94d8df3ddc31e8de0e66f15f73c5b77cf798df4
+'Erdos64.Expander.Prune07.nodup_snoc' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Climb08.extend' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Levels08.chain' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.first_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.middle_ne' depends on axioms: [propext, Quot.sound]
+Clean08 7edc907933b1bb40e0c32ef30bdab5cf99e88a9bde2889f7dd5da6c92274c5a6
+'Erdos64.Expander.Prune07.FirstLevels.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.Clean08.adjacent' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.width08' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.NarrowHost.clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+Trim08 fb425db1d008267807671b211fddb8200242c7d6c54568765c4412df65b9dfb3
+'Erdos64.Expander.Prune07.Rooted08.depth_zero' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.Rooted08.farthest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.Rooted08.erase_max' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Rooted08.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tree08 21b28bf5fa77e236503bab8a4a7b64279a638e299030f455b1e31c6f7174d41c
+'Erdos64.Expander.Prune07.branch_iff' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Rooted08.edge_facts' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Rooted08.underlying' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Rooted08.edge_count' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Rooted08.simple' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.forest_no_cycle' does not depend on any axioms
+'Erdos64.Expander.Prune07.Rooted08.forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Span08 897380f9aa63999216202c64b0abbde3312f3703fcce3f07d04fe65aabb43f72
+'Erdos64.Expander.Prune07.Line08.reverse' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.Line08.walk' does not depend on any axioms
+'Erdos64.Expander.Prune07.Span08.reverse' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Span08.restore' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Span08.same' depends on axioms: [propext]
+'Erdos64.Expander.Prune07.Span08.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.Rooted08.spans' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Prune07.Rooted08.connected' depends on axioms: [propext, Quot.sound]
+Pool08 999192502c784babf286e09ff59f7b5caee3fa7ce8f568b9622dcf9afbfaa40a
+'Erdos64.Expander.Prune07.level_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.NarrowHost.pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+Faster08 edb73f85b5c01b43e60f6e5e447d56da4f81f6213a53c44f1df9afc13bf550ad
+'Erdos64.Expander.Prune07.old_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.old_half_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.fast_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.fast_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.fast_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.narrow_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.four_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.four_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Choice06 2b91ad0022e370d11f279ce3ebe47848477f2089aae7190365c7180010c4e68b
+'Erdos64.Expander.Choice06.recover' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Choice06.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pools06 e819ebaac223108d72958011f737b0520e73c3fc9216dce921a6227b2e7399f1
+'Erdos64.Expander.Choice06.Table.stable' depends on axioms: [propext]
+'Erdos64.Expander.Choice06.choose_pools' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slots06 a937c3e567cb344b818c268919034489e3abf0d640caaabe5616a6a83f467364
+'Erdos64.Expander.Choice06.decode_inj' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Choice06.decode_onto' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Choice06.slots_length' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Choice06.slots_nd' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Choice06.slots_all' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Choice06.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+Owners06 c57d96d15b2063c0244f830b4563a0a94556ba1aa592b40502c15a7e806bc10b
+'Erdos64.Expander.Choice06.unique_owner' does not depend on any axioms
+'Erdos64.Expander.Choice06.mark_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Choice06.records_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Choice06.mark_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Choice06.record_position' depends on axioms: [propext]
+'Erdos64.Expander.Choice06.select_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+Endpoints06 a8a13df1ba6d7746b85a4fa1750c420409c42cf71ed3d4b88980f303ed47cd73
+'Erdos64.Expander.Choice06.inside_bound' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Choice06.restore_ends' depends on axioms: [propext]
+'Erdos64.Expander.Choice06.select_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Choice06.linked_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Choice06.keep_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Narrow06 fb483e7ce36f7a45f9772e846213a414e43eaffeb80966faede813eec28448b6
+'Erdos64.Expander.Choice06.scale_budget' depends on axioms: [propext]
+'Erdos64.Expander.Choice06.scale_counts' depends on axioms: [propext]
+'Erdos64.Expander.Choice06.narrow_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch09 c0fbda0750a759656e6e08641256080ec5ac0a350f97ea54a8f27fcc2aecd1f6
+'Erdos64.Expander.Build09.empty_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.marked_size' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Build09.marked_upper' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Build09.marked_lower' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Build09.book' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Build09.batch' depends on axioms: [propext, Quot.sound]
+Families09 9b1cd897731e528dc9202a91a384569ad139e43a65f8bae38bd1d031b27baff7
+'Erdos64.Expander.Build09.HasPool.large' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Build09.CleanLink.width' does not depend on any axioms
+'Erdos64.Expander.Build09.candidates09' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.one09' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.list09' depends on axioms: [propext, Classical.choice, Quot.sound]
+Select09 bba96d981814ce225d14ff2279e596fb7119579ca2c61dba52cbd53b0fd7f6e6
+'Erdos64.Expander.Build09.network09' depends on axioms: [propext, Classical.choice, Quot.sound]
+Requests09 6919d3a5a11e13d035c17cb518e785506f5bba0f6d2c5f35972f8a41e2d8a8d0
+'Erdos64.Expander.Build09.unused09' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.Network09.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.Network09.requests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.request_space' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Build09.stop09' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.pair09' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fixed09 1162a4c7beca84a10043fc11c70585958bd833a949fb2b6e826c4c7c2a639c80
+'Erdos64.Expander.Build09.link_fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.CleanLink.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.Network09.fixed' depends on axioms: [Classical.choice]
+'Erdos64.Expander.Build09.Network09.interior' depends on axioms: [propext]
+'Erdos64.Expander.Build09.Network09.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.fixed09' depends on axioms: [propext, Classical.choice, Quot.sound]
+Costs09 7c4ff5171342629b17e99f80cfea310e323f420e9510ed1fa4eb1aa25da4fca1
+'Erdos64.Expander.Build09.Prices09.earlier_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.Prices09.closed_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.Prices09.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.Prices09.stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.threshold09' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Build09.scale09' depends on axioms: [propext, Quot.sound]
+Exits09 f4bfe1cdf0679fd34bd5de4b1971e4495c38a3211dea4f74a811c838dfd0a268
+'Erdos64.Expander.Build09.EndFees09.fits_of_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.EndFees09.Fits.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.timing_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.exits09' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tickets09 8190ad59958f07620dadca847c3d3b965078e1b7eb021a9cd3b03e1405d963d1
+'Erdos64.Expander.Build09.Ticket09.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.Booked09.tickets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.Booked09.leg' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Build09.Booked09.side' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Build09.Booked09.actual_prices' depends on axioms: [propext, Quot.sound]
+Vacancy09 928289a9e012c01553bcdbbc4770c3b05753f357cb8f031405f280666fc83220
+'Erdos64.Expander.Build09.saturated09' depends on axioms: [propext, Classical.choice, Quot.sound]
+Equality09 8eb881b3ddd9b7e982bd9a9e7fa56df64e0a1d01889e90a05943f8faed3b33e9
+'Erdos64.Expander.Build09.minimum_direct' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Build09.shortest_equality09' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.represented_safe' does not depend on any axioms
+'Erdos64.Expander.Build09.blocked_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.head_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.direct_equality09' depends on axioms: [propext, Classical.choice, Quot.sound]
+First09 0e384707c309da1cf77d177a84fa0eb78008df97b30827d432ef457865043f07
+'Erdos64.Expander.Build09.first_link09' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Build09.list_minimum09' depends on axioms: [propext, Classical.choice, Quot.sound]
+Charge10 f90f17924dffffd92180c6a26b7f43bfb45a63f46585263351f66e55fe1f4795
+'Erdos64.Expander.Ingress10.swap10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Ingress10.small10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Ingress10.account10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Ingress10.cheap10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Ingress10.full_loss10' depends on axioms: [propext, Quot.sound]
+Stage10 b0813a392fc8e0dfad62e3577db82c698f4d28d3aa412d7a0a473b387b7b1268
+'Erdos64.Expander.Ingress10.fresh10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Ingress10.target_loss10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Ingress10.stage10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Access10 728c2a753697e2fa5930b2c41ac1aa9299ba07b06b8bd13f0f38e281ebe6b98c
+'Erdos64.Expander.Ingress10.clear10' depends on axioms: [propext]
+'Erdos64.Expander.Ingress10.mass_more10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Ingress10.reserve10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Entry10 f25e72c3475a112d90e7498ea2c79e6bf3490d74fa0b247de22a397d34442f5b
+'Erdos64.Expander.Ingress10.prefix10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Ingress10.entry10' depends on axioms: [propext, Quot.sound]
+Launch10 8bad7b1a10ce988e7c2580bd297f300cb4b00e92efe78fd32be676dcce7ca2db
+'Erdos64.Expander.Ingress10.launch10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Ingress10.ingress10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Witness10 5ef8309d4bd4c62e83b4ab5edc385599e848d183d5c6f0363eda9ee5d89bad11
+'Erdos64.Expander.Ingress10.inside_line10' depends on axioms: [propext]
+'Erdos64.Expander.Ingress10.full_inside10' depends on axioms: [propext]
+'Erdos64.Expander.Ingress10.exact_degree10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Ingress10.hold10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Ingress10.held10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Ingress10.booked_ingress10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Routes10 c8f8134e7dfa0ea68e2a939ba4123f62be670ca2133a338041aa2d20e90de55f
+'Erdos64.Expander.Residual10.reach_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Residual10.reach_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Residual10.reach_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Residual10.drop_to10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.simple_min10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.extract10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Residual10.Best10.listed' depends on axioms: [propext, Quot.sound]
+Residual10 676107d48c06311b631571b1c6fc093e2a8b5bbe94edc356d3bdcd8c2158edda
+'Erdos64.Expander.Residual10.Trace.fee' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.charge_cut' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.pass10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gate10 795801711f3ba324fd9661db5feea55b45a4be0e63534ff57c222a093eaaa70b
+'Erdos64.Expander.Residual10.gate_pass10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Residual10.nearby10' depends on axioms: [propext]
+'Erdos64.Expander.Residual10.filter_sub10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.jumps10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.Trace.jumps' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.separator10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Directed10 006521ec8e34db794d09ec8d1d243957b027069f11d236faac93f18b17727677
+'Erdos64.Expander.Residual10.advance10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Residual10.Advance.back' depends on axioms: [propext]
+'Erdos64.Expander.Residual10.directed_cover10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Residual10.directed10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Residual10.ordinary10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Partition10 5130d002f26b2a097abeac1408c17f69afa6c4c55d3743cb82fe6108e934ee96
+'Erdos64.Expander.Residual10.sub_simple10' does not depend on any axioms
+'Erdos64.Expander.Residual10.cut_perm10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.adj_cons10' depends on axioms: [propext]
+'Erdos64.Expander.Residual10.not_adj10' depends on axioms: [propext]
+'Erdos64.Expander.Residual10.remove10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.peel10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.partition10' depends on axioms: [propext, Quot.sound]
+Orient10 2f369f26e8f00ae1f6c3c5e43f3409547b418a3143bfc20c189b7550fe88b5ba
+'Erdos64.Expander.Residual10.head_route10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.trace10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.route_simple10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.one_way10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.orientation10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Residual10.orient10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Augment10 51ae3706e52d36247010d2ab2a45f3f0cf895ecd45415c3ba3cc5376f8be459b
+'Erdos64.Expander.Residual10.residual10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Residual10.searches10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Residual10.arms_input10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Support10 5543bd74136a36fe5eea65e28dae51f5e759f46240604744e6ae67454a522146
+'Erdos64.Expander.Residual10.remove_supported10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Residual10.theta_input10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Together10 6fcb629394fb9d1427d155c018579b5f7010d1e92157304bfb1e3f35d0fb1747
+'Erdos64.Expander.Ingress10.Landing10.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Ingress10.through_search10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cut11 691dc3a200cde663c60c3dab9d0a2ed0842c76d4ba823e45960e2015f0fac9b2
+'Erdos64.Expander.Split11.reverse_nd' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.exits_back' depends on axioms: [propext]
+'Erdos64.Expander.Split11.net_exits' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.closed_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Split11.pull11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pull11 861eb151f4816b858a7f2e43a5de45d6be98de14a2347780883a91c519e782bd
+'Erdos64.Expander.Split11.debit_nd' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.debit_iff' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.pull_twice11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Split11.demand_from11' depends on axioms: [propext, Quot.sound]
+Pair11 03d826a2e86757e640970f85d67d352b5e406a9f3efe2b2d2b7172545f568757
+'Erdos64.Expander.Split11.route_len11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.union11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.from_arcs11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Split11.decompose11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Choice11 542031f6291691a88451df72f01addeb2991df465f47be073ccc136e2023ed49
+'Erdos64.Expander.Split11.after_first11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.any_first11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Account11 6e4a48c6da827c949210ad5ad0d1bca55b39fbcb6d7a7a5e3f38291f95cd694e
+'Erdos64.Expander.Split11.split_count11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.rev_mem11' depends on axioms: [propext]
+'Erdos64.Expander.Split11.matched11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.active_count11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.live_count11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.accounted11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Degrees11 c3bafb3974b62809fef0f93deb92c0fe30cb0c964366fe94563f6f74b3d8361e
+'Erdos64.Expander.Split11.Pair11.cut_bound' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.visits11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.charge_vertex11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.Pair11.meeting' depends on axioms: [propext, Quot.sound]
+Core11 03a24e6bbbfb1e89cc78969c0a3b33e1d342f8c041a853e8baa7aecb0c76be1d
+'Erdos64.Expander.Split11.Branch11.outside' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.Pair11.core_bill' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.Pair11.contacts' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.arms11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splice11 a2797424101361cfca536ceeb058c64b8e39f7190c3016e959ab215e6a33bdac
+'Erdos64.Expander.Split11.append11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.splice11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.splice_arm11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Theta11 3d9c85b8d5aad4fa52e72b9e199c959a8810e45b29f1dcb51f1b03c125c09fd8
+'Erdos64.Expander.Split11.theta11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Complete11 200616b8013cec55bafcbdd886b8c82baefc78e033ee62380429cf1cc44b08e4
+'Erdos64.Expander.Split11.complete11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Split11.provision11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Record11 41cb4de5f40da474a7dd061d3efe420a8c8297b6d9a2fe3aa1242bc41aff065b
+'Erdos64.Expander.Split11.extract_pair11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Split11.disjoint11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.recorded11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Split11.fixed_arms11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exchange11 a96da691946f40cd2f6929bb96956dc5683b70683cc5a1728d6369547ca92664
+'Erdos64.Expander.Split11.initial11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.input_head11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.trace_exit11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.exchange11' depends on axioms: [propext, Quot.sound]
+Restore11 60c2abad4869d83e6e80223e66ce57880b6824d3cbec819d8d081c66bd1e19db
+'Erdos64.Expander.Split11.restore_unique11' depends on axioms: [propext]
+'Erdos64.Expander.Split11.listed_route11' depends on axioms: [propext]
+'Erdos64.Expander.Split11.simple_subgraph11' does not depend on any axioms
+'Erdos64.Expander.Split11.core_size11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Split11.restored_theta11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cycle11 ecd83d87000a8cf6a747d924fd3cc434d2774d852f0edeedba50826e6c24784a
+'Erdos64.Expander.Split11.close_cycle11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.cycle_through11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Split11.has_edge11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Footprint11 a91a20e81d3638fb949d958eb1680c4a3a7ec41302863f89cd1f45afde83746e
+'Erdos64.Expander.Split11.Arm11.drop' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.short_exact11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.protect_pair11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.protect11' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Split11.unsigned11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Uncross12 571da11092981328aec879367a56287c737169f458efdfdb4b29abc87dc54879
+'Erdos64.Expander.Shore12.submod12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.shell_bound12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.smaller12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.split12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.intersect12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.extend12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.overlap12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces12 b1247c41aa436d382c94b8708bc966da6ef06972104fef86194e714794a0a2b3
+'Erdos64.Expander.Shore12.minus12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.forced_binary12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.solid12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Packing12 2df38fea2ad2902152868bf90cc26ec14c2fe208515dfb55650c9dfcfea9beba
+'Erdos64.Expander.Shore12.bill_add12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.bill_shell12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.union_mass12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.add12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.pack12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counting12 42719eb45480d739a21c6b1d7fdf53d5f80eb5b87842438291e974e23b0163e8
+'Erdos64.Expander.Shore12.volume12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.tiny12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.solid_cost12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.layer_even12' depends on axioms: [propext, Quot.sound]
+Induction12 7bef0bde86ccf5a42435fdb90340dfc28f7bae2ed7999a6ed35ca598c8f09838
+'Erdos64.Expander.Shore12.strong12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.child12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.paid_shore12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Centre12 a6d5c342a46c247bd7ec0a3211dd09f59ed9d21834a95ff067601fd7b533acf8
+'Erdos64.Expander.Shore12.opposite12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.bill_flip12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.density12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.global12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.marked_centres12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.find12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Delete12 b5e0db76a73d7c36bb941ea2ab5bc85e45e357f0f7bb9209dc463eecbfa0b2e1
+'Erdos64.Expander.Shore12.lift12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.delete12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.delete_two12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Spokes12 568033e1b37d07bab3fd2c08e1b65cd8e10f1ed7fc88a483e9513ba681670fd0
+'Erdos64.Expander.Shore12.different12' depends on axioms: [propext]
+'Erdos64.Expander.Shore12.take12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.spokes12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frame12 28e0b4ee6d9e14a9f38bc07978750089e84a31ccd66b89b61211c8315fb1e8b5
+'Erdos64.Expander.Shore12.steps_cut12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.stays12' depends on axioms: [propext]
+'Erdos64.Expander.Shore12.frame12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hub12 90cfd0ec4817e815336a6ba4167af7c654a83122f5f70faa814ef2f88158312f
+'Erdos64.Expander.Shore12.robust_from12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.degree_two12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.hub12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.stage_hub12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local12 8f5b42d7e1f8e4d860c739ecd00ba921d2b91683acfa97423d7f27955a2aa360
+'Erdos64.Expander.Shore12.cheap12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.local_delete12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.independent_delete12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Many12 0e53ca59bc698606dc247b0b9361e41c313be024532d1c88b15f3c99b8b309bf
+'Erdos64.Expander.Shore12.exact_centres12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.reserve12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.escape12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.two_centres12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Circle12 52100b402a84eceff5116ce4c4823902c68480d513a06a4ab60e43593f28687a
+'Erdos64.Expander.Shore12.equal12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.circle12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fan12 a3d8ecaebc8fa7fb4b864e9bd69d953af5ed3f5f21ea259d51768eea545e09bb
+'Erdos64.Expander.Shore12.fan12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.layout12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.Hub12.layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+Segment12 ec570a1eed4e3ea6b83eeb5436dc598e76edfdab2c10c59c62d062dda6aa186d
+'Erdos64.Expander.Shore12.interior12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.Seg12.rev' depends on axioms: [propext]
+'Erdos64.Expander.Shore12.Seg12.link' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.divide12' depends on axioms: [propext]
+'Erdos64.Expander.Shore12.order_pair12' depends on axioms: [propext]
+'Erdos64.Expander.Shore12.once12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.unique12' depends on axioms: [propext, Quot.sound]
+Interior12 f75a2281fa04498d2ce7377188d6faa3de253374df633c9813dc01693b276e6c
+'Erdos64.Expander.Shore12.strip12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.circle_lists12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.fan_lists12' depends on axioms: [propext, Quot.sound]
+Shape12 bb746645cf8745d8d39662eb053d70e656cc6d8f5efe1e701d0e9482ff8f05c0
+'Erdos64.Expander.Shore12.on_arc12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.reroute12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.same_arc12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.opposite_arc12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.shape12' depends on axioms: [propext, Quot.sound]
+Rooted12 3b086a5f5d1f22bf06fb81c438e0e0d886db4304f6428738a4abcbe857ad770f
+'Erdos64.Expander.Shore12.incident12' does not depend on any axioms
+'Erdos64.Expander.Shore12.listed12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.Seg12.listed' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.Seg12.restore' depends on axioms: [propext]
+'Erdos64.Expander.Shore12.chosen12' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Shore12.rooted12' depends on axioms: [propext, Quot.sound]
+Subdivision12 fb65c3779681d6a7e5ea18a57c8a6c40e8b3b28a1afc6b7e4cf18b9270f09ce1
+'Erdos64.Expander.Shore12.Hub12.rooted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Shore12.stage_subdivision12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Region13 29e30e2cc2a1573ca8e7b243bd15ae37c3f2a91b4ef7425ac06543543f6fbacd
+'Erdos64.Expander.Passage13.walk_line13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.cross_line13' depends on axioms: [propext]
+'Erdos64.Expander.Passage13.Region.relabel' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.addV_iff' depends on axioms: [propext]
+'Erdos64.Expander.Passage13.add_mass13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.point13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.outside13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.Region.grow' depends on axioms: [propext, Quot.sound]
+Transfer13 0eacee5da244bfb19261f7d011fcf924bda9a1252db261a3cfbf5e90e383eb33
+'Erdos64.Expander.Passage13.exit13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.maximal13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.transfer13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Median13 f67ba86f4b408ee06a9daa2bdb35566f02cd1971ae32d2f13db2b14da0c8b0ed
+'Erdos64.Expander.Passage13.median13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Paths13 0b5e7a91daed00e3069a559e38f9664721130e69dc3e406f437397a476eb0786
+'Erdos64.Expander.Passage13.Way.rev' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.Way.extend' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.Way.map' does not depend on any axioms
+'Erdos64.Expander.Passage13.glue13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.meet13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.via13' depends on axioms: [propext, Quot.sound]
+Sign13 503cb58811ce1bad9c417a588dd2b49b6b9b45900ec9b69c7d82165ebb0a7c97
+'Erdos64.Expander.Passage13.Region.leg' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.lift_leg13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.four13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.sign13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Arc13 0f833927b2355dc9697735c43eba683038ca79b93ff56ed22af3e437c3abc83c
+'Erdos64.Expander.Passage13.arc_join13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.tally_join13' depends on axioms: [propext]
+'Erdos64.Expander.Passage13.bridge13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.bypass13' depends on axioms: [propext, Quot.sound]
+Whole13 11a661b8e7e22c6d39ae36a548c9fec84f72e01b46164a61ae39b857864a3ab4
+'Erdos64.Expander.Passage13.whole13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.sparse_core13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Short13 9a92ab31b42ba47e311d334bc6a5a24d07f812d6a64be980dad86db2d344abcd
+'Erdos64.Expander.Passage13.Triangle13.lift' depends on axioms: [propext]
+'Erdos64.Expander.Passage13.Square13.lift' depends on axioms: [propext]
+'Erdos64.Expander.Passage13.distinct13' does not depend on any axioms
+'Erdos64.Expander.Passage13.drop_count13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.onward13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.five13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.forest13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.sparse13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Triangle13 c45f68e98389819ca2ef637e8d22b784c4a0c32f4fcb029bb4b2baa92b3dc9bd
+'Erdos64.Expander.Passage13.triangle_paths13' depends on axioms: [propext]
+'Erdos64.Expander.Passage13.triangle_pair13' depends on axioms: [propext]
+'Erdos64.Expander.Passage13.triangle_core13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.signed_core13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extend13 02bc1fb833a0b973210657cca40573209ab4728a3488f6ba43b5bc742f4d925a
+'Erdos64.Expander.Passage13.carry13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.short_menu13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.extend_menu13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.reverse_menu13' depends on axioms: [propext, Quot.sound]
+Unit13 b62538d7226c57279cc704743b1fec3cbc77ef991d1cd94d6f5ed7a8f7024aa5
+'Erdos64.Expander.Passage13.attach13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.unit13' depends on axioms: [propext, Quot.sound]
+Supply13 a2623d5017fffb215be2c90c371afb8068f1a0267f28ebbe0649ee3981d6f348
+'Erdos64.Expander.Passage13.supply13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.fixed_supply13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Stock13 af2152d300ce3add5de0b31def8b0140a880a58198a0144977fb793ea2f0b2be
+'Erdos64.Expander.Passage13.Stock13.relax' depends on axioms: [propext]
+'Erdos64.Expander.Passage13.Stock13.price' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.exclude13' depends on axioms: [propext]
+'Erdos64.Expander.Passage13.reserve13' depends on axioms: [propext, Quot.sound]
+Harvest13 1f4d5305dce228103b943bea6eaa54208eada7d02bdf7beba547d871d127d7b6
+'Erdos64.Expander.Passage13.harvest13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.many_units13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Prefix13 c43775b09a4c0eeb29e57cb66ddf1703086900b9ddae6fd56dfd1cdc540f66fd
+'Erdos64.Expander.Passage13.width_sum13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.room13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.prefix13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.hit13' depends on axioms: [propext, Quot.sound]
+Six13 5b34a546609338426ca213ef2d8154982b2989aae15040217c6e313bbcb692e5
+'Erdos64.Expander.Passage13.fresh_pools13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.six13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Reserve13 5047723045636701392d5f1e6a428e09d3ee5bf71106751f11f19763ddf6ac12
+'Erdos64.Expander.Passage13.later13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.twice13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grid13 537dc424a27619a3f46d91c31e68ece5d5aeb3c4f298330742eeffba9fe300b1
+'Erdos64.Expander.Passage13.grid13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.Grid13.different' depends on axioms: [propext]
+'Erdos64.Expander.Passage13.misses13' depends on axioms: [propext, Quot.sound]
+Plan13 e232076f0a9141e3ea83ca0b6a3426d39e0130f52666bd0a3141314ea98eb95b
+'Erdos64.Expander.Passage13.Job13.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.indexed13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Directed13 6d4be46e3b1aa193bc6ff893e0e4a945f7e1ca97a1614e3336d9be9c3586c954
+'Erdos64.Expander.Passage13.price_one13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.directed_four13' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Passage13.directed_sign13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.Directed13.signed' depends on axioms: [propext, Quot.sound]
+Schedule13 06263c523cc9d2258997022f1207efa8adc0d2a57dc24055d87bf3d820e9675b
+'Erdos64.Expander.Passage13.schedule13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.scheduled_supply13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Arrival13 95b09d9c36975d9248232b70f4490ea0a00ab539fb36b245f9ecc75a1f79d202
+'Erdos64.Expander.Passage13.arrive13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.Threshold13.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+ChoiceB 9f667789b219fae0c8e0d27629e6cb7404d389906e2a32d93f3f1c452700df71
+'Erdos64.Expander.Sweep.slowStep' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Sweep.nextScale' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Sweep.product16' depends on axioms: [propext]
+'Erdos64.Expander.Sweep.roomSeventh' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Sweep.pickScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Contact13 aa826fb25741df5f292950f95cf704e843f6ab759e3a9f0eaec88042347ac725
+'Erdos64.Expander.Passage13.Price13.cap' does not depend on any axioms
+'Erdos64.Expander.Passage13.price_at13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.incoming_right13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.enters13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.forward13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Timing13 de04f2f25cf7c0e8e6768e0a8911a6c529d632ec1f7a66b5b3ec95470c415cb8
+'Erdos64.Expander.Passage13.stop_at_entry13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.final_price13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.Schedule13.timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Passage13.timed_supply13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Gain14 d43f37bbb69a009e6b3ee5ed12282c2c961d9705fc14b80bcbaa2080cf5369e9
+'Erdos64.Expander.Rows14.zero14' does not depend on any axioms
+'Erdos64.Expander.Rows14.split14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.local14' depends on axioms: [propext, Quot.sound]
+Track14 8a192583ddff6828001b3523ef820834b726e78211a32745b92896f830a002e4
+'Erdos64.Expander.Rows14.inside14' does not depend on any axioms
+'Erdos64.Expander.Rows14.prior14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.step14' depends on axioms: [propext, Quot.sound]
+Pass14 dcccef087d9f261c49fead216e2f74ab1c7ff6a51112a0014c80a58e4c222ff4
+'Erdos64.Expander.Rows14.initial14' depends on axioms: [propext]
+'Erdos64.Expander.Rows14.extend14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.continue14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.finish14' depends on axioms: [propext, Quot.sound]
+Row14 abfb3cc6f3fe7e6983d7a081b8da1b58a7f0cbc9156c6ef6253f6078cc4bf568
+'Erdos64.Expander.Rows14.prefix14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.build_row14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Circuit14 af4ffd8870db13aad60ecd09781bca78499eae762822af0b9cbc4c3410f9fb06
+'Erdos64.Expander.Rows14.close14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.lane_unique14' does not depend on any axioms
+'Erdos64.Expander.Rows14.around14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.cycle14' depends on axioms: [propext, Quot.sound]
+Parity14 e351a4ed239866d57a079f97a4810b2b61edef97ad58f75f24a1e91bc68b71d4
+'Erdos64.Expander.Rows14.parity14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.close_rows14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Land14 cec085d2f03cb82a03cd87a653e60b9647ba7e4a1109c194e50d9265f691760d
+'Erdos64.Expander.Rows14.sub14' depends on axioms: [propext]
+'Erdos64.Expander.Rows14.Free14.air' depends on axioms: [propext]
+'Erdos64.Expander.Rows14.land14' depends on axioms: [propext]
+Book14 448fe9c51b6c377ddaf9c3cca0705308fa022bee6de6544b7991bed67042b898
+'Erdos64.Expander.Rows14.slot14_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.after14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.indexed14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.off14' depends on axioms: [propext, Quot.sound]
+Orders14 902b083342122d081d02167db40a8787bb889a360e41296310fff3156b372043
+'Erdos64.Expander.Rows14.orders14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.gate14' depends on axioms: [propext]
+'Erdos64.Expander.Rows14.in_gate14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.out_gate14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Stop14 dc1230be489982a8628865fd89512b548581fa37780cdf5462ff83eb5f32f836
+'Erdos64.Expander.Rows14.record14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.decide14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.physical14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Result14 5f1952d639946279f376831835056e82b129ba0cad06337ca2c64683ef9a94ae
+'Erdos64.Expander.Rows14.pool_end14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.ends14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.realize14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.scheduled14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Switch14 59e0f77ef8711bea48d9cd381df807f4296517a06e69ebe7adec77c298837e7e
+'Erdos64.Expander.Rows14.add14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.skip14' does not depend on any axioms
+'Erdos64.Expander.Rows14.single14' does not depend on any axioms
+'Erdos64.Expander.Rows14.key14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.colour_ok14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.second14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.distinct14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.switch14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Blocks14 0e822e6f7bf35299b416622da5c59d39fa5e7ce45c58e3a605b61fdca0cb9cf1
+'Erdos64.Expander.Rows14.cut14' depends on axioms: [propext]
+'Erdos64.Expander.Rows14.even_switch14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.fine14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.positive14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.move14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.coarse14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.exact14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Interval14 ea39f25b9dba9da36a5e1c91a90fe119c5377ba09b09322a1252d72ac7446786
+'Erdos64.Expander.Rows14.slack14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.realize_target14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.interval14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Power14 5c9a3120a7748d7450ac9fadf90f6a4d7523767c1dfbeb7ea4750f71a72d29f8
+'Erdos64.Expander.Rows14.four_cycle14' does not depend on any axioms
+'Erdos64.Expander.Rows14.window14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.power14' depends on axioms: [propext, Classical.choice, Quot.sound]
+SweepB 6a13d41df054c6c6207770bedd1d701b08672b3085818fa946ad9dae80c9f082
+'Erdos64.Expander.Sweep.enlarge' does not depend on any axioms
+'Erdos64.Expander.Sweep.wide15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Sweep.seventh' depends on axioms: [propext, Classical.choice, Quot.sound]
+Closed14 10da7de6c5d99b32a02b6e8220a064dc9d13ef485619e5512347de4d6a26c2fe
+'Erdos64.Expander.Rows14.unusedClosing14' depends on axioms: [propext]
+'Erdos64.Expander.Rows14.closed_iff14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.square_iff14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cyclic14 679b28ed8cf691315645031e78f591a05466ca6bfe162ae8d104b6f53bb596a4
+'Erdos64.Expander.Rows14.toCyclic14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.ofConsecutive14' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Rows14.cyclic_iff14' depends on axioms: [propext, Quot.sound]
+Public15 51d2dd8a17f3042c53ee9913fe2400625bfba8ffa1e531138794a6db714a1358
+'Erdos64.Expander.Rows14.deficiency_two14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Rows14.seventhCycle16' depends on axioms: [propext, Classical.choice, Quot.sound]
+Avoid15 75ef1247d0f8c3ac2ff5e6e63d5a82218b357b57275b24942b3ed540eb2230ed
+'Erdos64.Expander.Packing15.ringFrom15' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Packing15.fewerSquares15' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Packing15.productPower15' depends on axioms: [propext]
+'Erdos64.Expander.Packing15.doubleRoom15' depends on axioms: [propext, Quot.sound]
+Pack15 e3fe25ab50bb0953088c4e55147005653be621db4498a7e2437c0ec761b33805
+'Erdos64.Expander.Packing15.packFrom15' depends on axioms: [propext, Classical.choice, Quot.sound]
+Boost15 4ea1a4dd59928199ee110f1d26b1ed34beddf33ccdd7611ca480e8e12a39a19a
+'Erdos64.Expander.Packing15.scale_bounds15' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Packing15.rescueTight15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Packing15.avoidTight15' depends on axioms: [propext, Classical.choice, Quot.sound]
+Count15 28572aea270d3581b924180cccc7ed3de123d4318dd604dcfef8323ae911d063
+'Erdos64.Expander.Packing15.packTight15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Packing15.selectTight15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Packing15.commonTight15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Packing15.atFloor15' depends on axioms: [propext, Classical.choice, Quot.sound]
+Family15 ccf5efb5b022e0fff1dca0f71d7345cdaebe0c51df43bb3ddaa979a297ebc990
+'Erdos64.Expander.Packing15.indexRing15' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Packing15.family15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Packing15.commonPower16' depends on axioms: [propext, Classical.choice, Quot.sound]
+Weighted16 29d5b87315e9786d145e4fde74754d0d374a35e12eec6d1ea9de2b3dfe737a30
+'Erdos64.Expander.Packing15.weighted16' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Packing15.weightedAfter16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Packing15.prescribedAfter16' depends on axioms: [propext, Classical.choice, Quot.sound]
+Universal16 5df92c62ef629cfee4123bc87cf4b10623bde687c5f4d32c8545eba4fa0d4b16
+'Erdos64.Expander.Packing15.prescribed16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Packing15.dichotomy16' depends on axioms: [propext, Classical.choice, Quot.sound]
+Interval16 daffd9a4510f213c9018a1652eb4fe5e46f534a2528a41b511c897ea72074bb7
+'Erdos64.Expander.Packing15.tallyBound16' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Packing15.wholeBudget16' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Packing15.wholeAfter16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Packing15.allEven16' depends on axioms: [propext, Classical.choice, Quot.sound]
+Shell10 2bde5976734f2f301e2645bb9bb9b78acb2edd2160c387a03814631b2583cd4c
+'Erdos64.Expander.Residual10.Trace.double' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.shell_bound10' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Residual10.fast_pass10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tie07 fd35c069b6083c548d9930c23e10969c5fbeaec0a983bb30091d353a27b00c32
+'Erdos64.Expander.Prune07.tie_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.lost_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.weak_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Prune07.ready_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+Charge17 f3e68bdb5289f45d0d22fc5ceadc5f5f86b359adfa5b25ba5563a3f558a19408
+'Erdos64.Expander.Growth17.payTip17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.payBoth17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.rebank17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.probe17' depends on axioms: [propext, Classical.choice, Quot.sound]
+Move17 bb3896813b9e08e358f0566e4e7284c67fd6f56a4e252015b3221dc1fa0aa7ae
+'Erdos64.Expander.Growth17.linkage17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.inner17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.newTip17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.move17' depends on axioms: [propext, Classical.choice, Quot.sound]
+Band17 02742baf9e3ae409f56856ff951ee732c5f67cb8546466dcddae2bb60bf365c6
+'Erdos64.Expander.Growth17.unmask17' depends on axioms: [propext]
+'Erdos64.Expander.Growth17.reverseCost17' depends on axioms: [propext]
+'Erdos64.Expander.Growth17.growBand17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.finishBand17' depends on axioms: [propext, Quot.sound]
+Climb17 d174d8d96084a5125318d1b3f490d3e1e86701c4cddfa7211281ea639fa164f1
+'Erdos64.Expander.Growth17.widen17' does not depend on any axioms
+'Erdos64.Expander.Growth17.climb17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.stopProbe17' depends on axioms: [propext, Classical.choice, Quot.sound]
+Reserve17 8bcc3951a3981bb2e498a7e2cb7c0f0503ee068c10937df0fae344cd4e0d39af
+'Erdos64.Expander.Growth17.collect17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.store17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.smallStored17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.reserve17' depends on axioms: [propext, Classical.choice, Quot.sound]
+Mixed17 bbfc882f0501b188f7693efac3b544fa2055ca37391ec52f1185e8c7a81018bf
+'Erdos64.Expander.Growth17.one17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.separate17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.weighted17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.weightedAfter17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.prescribedAfter17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.through17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.dichotomy17' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bridge17 5be32a4af0b8378f890b92a73c10b8fc00a5f0bdacb08317e1cdded7be13a0fb
+'Erdos64.Expander.Growth17.headroom17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.attempt17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.supply17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.result17' depends on axioms: [propext, Classical.choice, Quot.sound]
+Entry17 64cab329aa1b4c203651044a5235daa29d31fbc0d0253d0fbfddf27fdb3420bb
+'Erdos64.Expander.Growth17.assemble17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.enter17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.launch17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.intervalIfClosing17' depends on axioms: [propext, Classical.choice, Quot.sound]
+Colour17 cf65e9924ab2c08915820e07de8e307ff3ad3fb5908d3b7a55353519f432d92d
+'Erdos64.Expander.Growth17.colourPath17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.colourPair17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.short17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.spliceParity17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.closeIfOdd17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.supplyIfOdd17' depends on axioms: [propext, Classical.choice, Quot.sound]
+Arcs17 079fbeddb649968c62816f944691ec1ce432c1f1943a315b6ad1850f57590daf
+'Erdos64.Expander.Growth17.turn17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.rotate17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.arc17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.along17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.lead17' depends on axioms: [propext]
+'Erdos64.Expander.Growth17.next17' depends on axioms: [propext, Quot.sound]
+'Erdos64.Expander.Growth17.degree17' depends on axioms: [propext, Classical.choice, Quot.sound]
+Odd17 304cb589b30d4eadf4f7979e186bcbdca705bfff21a77c34c7cd5083511d926b
+'Erdos64.Expander.Growth17.shortOdd17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.cycleCore17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.oddCore17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.long17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.interval17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.prescribed17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.together17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Expander.Growth17.alternative17' depends on axioms: [propext, Classical.choice, Quot.sound]
