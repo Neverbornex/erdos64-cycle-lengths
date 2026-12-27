@@ -1,0 +1,110 @@
+Sanctuary · Paper 5 · Reproduction record · 25 December 2026
+Public release at https://erdos64-triangle-threshold.neverborne.chatgpt.site/
+Project verification on Linux x86-64
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+
+PDF SHA-256  20ea64828342f2c425e7125d459627f0ad7d970be5b5778722223c5ca153e3cf
+ZIP SHA-256  8c98567f14eae902af4308de16c8bf71d845bcbb6a16fa88939e90aff31b32b0
+
+Both files were downloaded from the public page. The PDF also matched
+the manuscript inside the ZIP. Each build started in a fresh directory.
+
+1. Complete release, from inside the extracted ZIP
+python3 verify.py --kernel
+
+Manifest, 508-module import order and 1,232 recorded reports checked.
+25 Cuts33
+50 Scales07
+75 Select09
+100 Core11
+125 Shape12
+150 Contact13
+175 Family15
+200 Pack18
+225 Walk20
+250 Core23
+275 Frames26
+300 Tri027
+325 Distance30
+350 Hull28
+375 Entrance29
+400 Final30
+425 Loss31
+450 Box33
+475 Lift33
+500 Harvest34
+508 Result35
+Joint34 PASS
+Types35 PASS
+Inspect35 PASS
+50 modules replayed
+100 modules replayed
+150 modules replayed
+200 modules replayed
+250 modules replayed
+300 modules replayed
+350 modules replayed
+400 modules replayed
+450 modules replayed
+500 modules replayed
+550 modules replayed
+Rechecked 13352 declarations in 550 modules against Std. Unsafe or partial declarations omitted: 40627.
+Sophie.Result35.hamiltonian OK
+Sophie.Result35.near OK
+Sophie.Result35.manyPairs OK
+Sophie.Result35.numbered OK
+Kernel replay PASS
+
+50 modules replayed
+100 modules replayed
+150 modules replayed
+200 modules replayed
+250 modules replayed
+300 modules replayed
+350 modules replayed
+400 modules replayed
+450 modules replayed
+Rechecked 10922 declarations in 463 modules against Std. Unsafe or partial declarations omitted: 40391.
+Sophie.Discount32.distance30 OK
+Kernel replay PASS
+
+Lean build PASS
+
+2. Hamiltonian statement in elementary list notation, using the intact ZIP
+python3 check_reader.py Erdos64-Paper-5.zip --jobs 3
+
+Original ZIP SHA-256 8c98567f14eae902af4308de16c8bf71d845bcbb6a16fa88939e90aff31b32b0
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+25/473
+50/473
+75/473
+100/473
+125/473
+150/473
+175/473
+200/473
+225/473
+250/473
+275/473
+300/473
+325/473
+350/473
+375/473
+400/473
+425/473
+450/473
+473/473
+def Paper5Reader.Statement : Prop :=
+∃ C,
+  0 < C ∧
+    ∀ (X : List Nat) (E : Graph) (T : List (List Nat)),
+      cubic X E →
+        ring E X → triples E T → C * X.length ≤ T.length ^ 3 → ∃ a L, 2 ≤ a ∧ L ⊆ X ∧ ring E L ∧ L.length = 2 ^ a
+'Paper5Reader.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Reader statement PASS
+
+The two kernel traversals in part 1 overlap. Neither is an independent
+implementation of the Lean kernel. They omit unsafe and partial auxiliaries.
+Part 2 uses the original proof and checks the conversion to a different
+statement of the Hamiltonian result. External peer review remains open.

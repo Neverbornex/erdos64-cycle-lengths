@@ -1,0 +1,162 @@
+import Result35
+
+/- Sanctuary, Paper 5. Reader's check of the Hamiltonian statement.
+   All hypotheses and the conclusion of 'threshold' below use only Std and
+   the definitions between this comment and 'Proof'. Vertices are natural
+   numbers in any Hamiltonian order. Each edge is listed smaller end first.
+   A triangle is its three labels in increasing order. -/
+namespace Paper5Reader
+abbrev Graph := List (Nat × Nat)
+
+def linked (E : Graph) (x y : Nat) := (x,y) ∈ E ∨ (y,x) ∈ E
+
+-- Pair each vertex with its successor, including the wrap back to the first.
+def ring (E : Graph) (L : List Nat) :=
+  3 ≤ L.length ∧ L.Nodup ∧
+  ∀ e ∈ L.zip (L.tail ++ L.take 1), linked E e.1 e.2
+
+def cubic (X : List Nat) (E : Graph) :=
+  E.Nodup ∧ (∀ e ∈ E, e.1 ∈ X ∧ e.2 ∈ X ∧ e.1 < e.2) ∧
+  ∀ v ∈ X, (E.filter (fun e => decide (e.1 = v ∨ e.2 = v))).length = 3
+
+def triples (E : Graph) (T : List (List Nat)) :=
+  T.Nodup ∧ ∀ t ∈ T, ∃ a b c : Nat, t = [a,b,c] ∧ a < b ∧ b < c ∧
+    (a,b) ∈ E ∧ (b,c) ∈ E ∧ (a,c) ∈ E
+
+def Statement : Prop :=
+  ∃ C : Nat, 0 < C ∧ ∀ (X : List Nat) (E : Graph) (T : List (List Nat)),
+    cubic X E → ring E X → triples E T → C * X.length ≤ T.length ^ 3 →
+    ∃ (a : Nat) (L : List Nat), 2 ≤ a ∧ L ⊆ X ∧ ring E L ∧ L.length = 2 ^ a
+
+-- Proof. Convert the elementary conditions to and from the library interfaces.
+open Erdos64.Expander.Prune07 Erdos64.Expander.Passage13
+open Erdos64.Expander.Return30 Erdos64.Expander.Return31
+open Sophie.Aggregate31
+
+private theorem incidence (E : Graph) (v : Nat) (h : ∀ e ∈ E, e.1 < e.2) :
+    degree E v = (E.filter (fun e => decide (e.1 = v ∨ e.2 = v))).length := by
+  induction E with
+  | nil => rfl
+  | cons e E ih =>
+    obtain ⟨x,y⟩ := e
+    have xy : x < y := h (x,y) (by simp)
+    have rest := ih (fun f hf => h f (List.mem_cons_of_mem _ hf))
+    change inc v (x,y) + degree E v = _
+    rw [rest, List.filter_cons]
+    by_cases hx : x = v <;> by_cases hy : y = v
+    · omega
+    all_goals simp [inc, single, bit, hx, hy, Nat.add_comm]
+
+private theorem host {X : List Nat} {E : Graph} (c : cubic X E) (r : ring E X) :
+    CubicHost X E := by
+  obtain ⟨nd, ends, count⟩ := c
+  have lt : ∀ e ∈ E, e.1 < e.2 := fun e h => (ends e h).2.2
+  refine ⟨⟨r.2.1, fun e h => ⟨(ends e h).1, (ends e h).2.1⟩,
+    fun e h => Nat.ne_of_lt (lt e h), ?_⟩, ?_⟩
+  · apply List.Pairwise.imp_of_mem _ nd
+    intro e f he hf ne
+    refine ⟨ne, ?_⟩
+    intro eq
+    have h₁ := lt e he
+    have h₂ := lt f hf
+    rw [eq] at h₁
+    change f.2 < f.1 at h₁
+    omega
+  · intro v hv
+    rw [incidence E v lt, count v hv]
+
+private theorem marks {E : Graph} {T : List (List Nat)} (t : triples E T) :
+    Triangles E T := by
+  obtain ⟨nd, ok⟩ := t
+  constructor
+  · apply List.Pairwise.imp_of_mem _ nd
+    intro s t hs ht ne perm
+    obtain ⟨a,b,c,rfl,ab,bc,_⟩ := ok s hs
+    obtain ⟨d,e,f,rfl,de,ef,_⟩ := ok t ht
+    have mem : ∀ x, x ∈ [a,b,c] ↔ x ∈ [d,e,f] := fun _ => perm.mem_iff
+    simp only [List.mem_cons, List.not_mem_nil, or_false] at mem
+    have ha := mem a
+    have hb := mem b
+    have hc := mem c
+    have hd := mem d
+    have hf := mem f
+    apply ne
+    have h₁ : a = d := by omega
+    have h₂ : b = e := by omega
+    have h₃ : c = f := by omega
+    rw [h₁,h₂,h₃]
+  · intro s hs
+    obtain ⟨a,b,c,rfl,_,_,u,v,w⟩ := ok s hs
+    exact ⟨a,b,c,List.Perm.refl _,Or.inl u,Or.inl v,Or.inl w⟩
+
+private theorem encode (E : Graph) (x z : Nat) (t : List Nat)
+    (h : ∀ e ∈ (x :: t).zip (t ++ [z]), linked E e.1 e.2) :
+    ∃ y, Line08 (Adj E) x y (x :: t) ∧ Adj E y z := by
+  induction t generalizing x with
+  | nil => exact ⟨x,.point x,h (x,z) (by simp)⟩
+  | cons a t ih =>
+    rw [List.cons_append, List.zip_cons_cons] at h
+    obtain ⟨y, path, close⟩ := ih a (fun e he => h e (List.mem_cons_of_mem _ he))
+    exact ⟨y,.cons (h _ (List.mem_cons_self ..)) path,close⟩
+
+private theorem spanning {E : Graph} {X : List Nat} (r : ring E X) :
+    SpanningCycle X E := by
+  cases X with
+  | nil => have h := r.1; simp at h
+  | cons x t =>
+    obtain ⟨y, path, close⟩ := encode E x x t r.2.2
+    exact ⟨x,y,x::t,⟨path,r.2.1⟩,close,List.Perm.refl _,r.1⟩
+
+private theorem decode {E : Graph} {x y z : Nat} {L : List Nat}
+    (line : Line08 (Adj E) x y L) (close : Adj E y z) :
+    L.take 1 = [x] ∧ ∀ e ∈ L.zip (L.tail ++ [z]), linked E e.1 e.2 := by
+  induction line with
+  | point a =>
+    refine ⟨rfl, ?_⟩
+    intro e he
+    have eq : e = (a,z) := by simpa using he
+    exact eq.symm ▸ (show linked E (a,z).1 (a,z).2 from close)
+  | @cons a b c t ab l ih =>
+    refine ⟨rfl, ?_⟩
+    obtain ⟨head, rest⟩ := ih close
+    cases t with
+    | nil => simp at head
+    | cons d ds =>
+      have eq : d = b := by simpa using head
+      subst d
+      intro e he
+      change e ∈ (a::b::ds).zip (b::(ds ++ [z])) at he
+      rw [List.zip_cons_cons,List.mem_cons] at he
+      rcases he with rfl | he
+      · exact ab
+      · exact rest e he
+
+private theorem internal {E : Graph} {X : List Nat} {x y : Nat} {L : List Nat}
+    (s : Simple X E) (l : Line08 (Adj E) x y L) (last : y ∈ X) : L ⊆ X := by
+  induction l with
+  | point a => simpa using last
+  | cons edge _ ih =>
+    apply List.cons_subset.mpr
+    refine ⟨?_,ih last⟩
+    rcases edge with h|h
+    · exact (s.ends _ h).1
+    · exact (s.ends _ h).2
+
+theorem threshold : Statement := by
+  obtain ⟨C,pos,go⟩ := Sophie.Result35.numbered
+  refine ⟨C,pos,?_⟩
+  intro X E T c r t bound
+  have g := host c r
+  obtain ⟨a,ha,size,x,y,L,w,close,len⟩ := go X E T g (spanning r) (marks t) bound
+  have last : y ∈ X := by
+    rcases close with h|h
+    · exact (g.ends _ h).1
+    · exact (g.ends _ h).2
+  refine ⟨a,L,ha,internal g.toSimple w.line last,⟨by omega,w.simple,?_⟩,len⟩
+  obtain ⟨head,edges⟩ := decode w.line close
+  rw [head]
+  exact edges
+
+#print Statement
+#print axioms threshold
+end Paper5Reader
