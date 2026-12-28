@@ -1,0 +1,151 @@
+SHA-256 matched 35 files
+Block tests PASS
+P, cap, T, lifts 64 9300 186151 55
+P, cap, T, lifts 128 12101040 1300325885 7315
+P, cap, T, lifts 256 55590605665555230 64240071425283317 145008513
+P, cap, T, lifts 512 11445612734308374948859496964270 156804082504547073801371817034657 96666661440229905
+Tree inputs PASS
+620 base, marked and uniform F minima 65 66
+806736 base, length mapped to word count and uniform F minimum {30: (2200, 132), 32: (2560, 136)}
+Core checks PASS
+Root slack and relative-growth inputs PASS
+Switch coefficients and boundary intervals PASS
+Parent paths checked 510
+Small surviving ring profile [(8, 5, 1, 3, 0, 0)]
+Additional checks PASS
+'Boundary.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary.pairingOrder' depends on axioms: [propext, Quot.sound]
+'Boundary.ringOrder' depends on axioms: [propext, Quot.sound]
+'Boundary.ringLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary.parity' depends on axioms: [propext, Quot.sound]
+'Boundary.detour' depends on axioms: [propext, Quot.sound]
+'Boundary.exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+== front60.py ==
+local inequalities 24 minimum slack 1988/12167
+small rows, roots and large comparison PASS
+avoidance lower bound 64 2413
+P, order cap, H root, F root, minimum surplus 64 9300 186151 186387 176851
+reserved 2 lifts at least 55
+avoidance lower bound 128 213762
+P, order cap, H root, F root, minimum surplus 128 12101040 1300325885 1341971605 1288224845
+reserved 4 lifts at least 7315
+avoidance lower bound 256 1722568361
+P, order cap, H root, F root, minimum surplus 256 55590605665555230 64240071425283317 66300837318189489 8649465759728087
+reserved 8 lifts at least 145008513
+avoidance lower bound 512 112733466334818063
+P, order cap, H root, F root, minimum surplus 512 11445612734308374948859496964270 156804082504547073801371817034657 161834222944120266369244927870813 145358469770238698852512320070387
+reserved 16 lifts at least 96666661440229905
+Physical order comparison PASS
+== scale60.py ==
+block, ports, restricted counts 7 (0, 1) [(3, 1), (4, 1)]
+block, ports, restricted counts 7 (0, 2) [(3, 1), (4, 1)]
+block, ports, restricted counts 7 (1, 2) [(4, 1), (5, 2), (6, 1)]
+block, ports, restricted counts 15 (0, 1) [(4, 1), (5, 1), (6, 1), (7, 2), (8, 1)]
+block, ports, restricted counts 15 (0, 2) [(4, 1), (5, 1), (6, 1), (7, 2), (8, 1)]
+block, ports, restricted counts 15 (1, 2) [(6, 1), (7, 2), (8, 3), (9, 6), (10, 7), (11, 6), (12, 6), (13, 4), (14, 1)]
+Local intervals, internal cycles, capped connectivity PASS
+F4 image and kernel lines PASS
+base order, girth, minimum L 114 10 44
+base order, girth, minimum L 620 15 66
+Moore budgets and girth margins PASS
+== links60.py ==
+Single deletion choices 7 [(0, 1, 2, 4), (0, 0, 2, 3), (0, 0, 1, 3), (0, 0, 2, 3), (0, 0, 1, 3), (0, 0, 2, 3), (0, 0, 1, 3)]
+Single deletion choices 15 [(0, 14, 7, 4), (1, 7, 0, 7), (0, 7, 0, 6), (0, 14, 7, 4), (0, 14, 7, 4), (0, 14, 7, 4), (0, 7, 0, 6), (0, 14, 0, 4), (1, 7, 0, 7), (0, 7, 0, 6), (0, 14, 0, 4), (0, 14, 0, 4), (0, 14, 0, 4), (0, 7, 0, 6), (0, 7, 0, 6)]
+8-point image, product image, classes and fiber 168 3528 294 4116
+length, min U, count, all-F min L 30 260 139944 132
+length, min U, count, all-F min L 32 266 49392 136
+length, min U, count, all-F min L 34 276 16464 144
+disjoint base 30-cycles 16464
+Base link weights [(4, 827316), (5, 115248), (6, 267540)]
+U link weights [(6, 20580), (8, 806736), (10, 115248), (14, 267540)]
+deletions, disjoint lower bound 0 4704
+deletions, disjoint lower bound 100000 1903
+deletions, disjoint lower bound 150000 740
+deletions, disjoint lower bound 175000 217
+deletions, disjoint lower bound 180000 117
+deletions, disjoint lower bound 185000 18
+deletions, disjoint lower bound 185912 1
+Links and packing PASS
+== pins60.py ==
+Eligible 6045 [(1, 248), (7, 217), (15, 155)]
+Eligible 6107 [(1, 248), (7, 186), (15, 186)]
+Eligible 6169 [(1, 124), (3, 62), (7, 155), (15, 279)]
+Eligible 6169 [(3, 31), (7, 217), (15, 372)]
+Eligible 6169 [(7, 186), (15, 434)]
+Eight-orbit certificate PASS
+Assignment totals 216 6696 28311552 877658112
+Both sharp minima PASS
+== rigid60.py ==
+1 4 1 4
+2 15 5 14
+3 49 19 44
+4 103 63 83
+5 349 152 172
+6 1487 216 323
+7 5670 216 535
+8 12235 216 618
+9 25733 216 620
+10 51864 216 620
+11 85200 216 620
+12 122707 216 620
+13 132516 216 620
+14 133920 216 620
+Block 7 port distances [2, 2, 3] port-fixed colors 7
+Block 7 port distances [2, 2, 2] port-fixed colors 7
+Block 15 port distances [3, 3, 5] port-fixed colors 15
+Unlabeled separation and rigidity PASS
+== audit60.py ==
+H,F,vertices,edges 78204 728532 11475408 17213112
+label and quotient 168 3528 294 4116
+link minima 291 3
+r,profiles,projections,min,C129,C256 30 152 88740960 129 493920 43115392299142087944606559747650945936716174595048408
+r,profiles,projections,min,C129,C256 32 235 96808320 134 0 94459123707791572411522780038987281180674024927671336
+r,profiles,projections,min,C129,C256 34 332 546967008 140 0 356080671479165853798374960217451052839940722954179744
+C256 subtotal 493655187486099514154504300004089279957330922476899488
+patterns 10 2016
+patterns 13 2016
+Normalized five-letter selections 192
+Independent audit PASS
+Lean
+'Sophie60.localGrowth' depends on axioms: [propext, Quot.sound]
+'Sophie60.smallRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sophie60.splitPrice' depends on axioms: [propext, Quot.sound]
+'Sophie60.ancestorPrice' depends on axioms: [propext, Quot.sound]
+'Sophie60.score' depends on axioms: [propext, Quot.sound]
+'Sophie60.scoreDyadic' depends on axioms: [propext, Quot.sound]
+'Sophie60.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sophie60.reserve' depends on axioms: [propext, Quot.sound]
+'Sophie60.bigMargin' depends on axioms: [propext, Quot.sound]
+'Sophie60.witnessOrder' does not depend on any axioms
+'Sophie60.off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sophie60.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sophie60.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sophie60.hitCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sophie60.uLong' depends on axioms: [propext, Quot.sound]
+'Sophie60.tail' depends on axioms: [propext, Quot.sound]
+'Sophie60.arithmetic' does not depend on any axioms
+'Sophie60.survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sophie60.robustGap' depends on axioms: [propext, Quot.sound]
+Rechecked 45 declarations (module count 1) over Init and Std. Unsafe or partial declarations omitted: 0.
+Sophie60.localGrowth OK
+Sophie60.smallRows OK
+Sophie60.splitPrice OK
+Sophie60.ancestorPrice OK
+Sophie60.score OK
+Sophie60.scoreDyadic OK
+Sophie60.room OK
+Sophie60.reserve OK
+Sophie60.bigMargin OK
+Sophie60.witnessOrder OK
+Sophie60.off OK
+Sophie60.single OK
+Sophie60.many OK
+Sophie60.hitCost OK
+Sophie60.uLong OK
+Sophie60.tail OK
+Sophie60.arithmetic OK
+Sophie60.survival OK
+Sophie60.robustGap OK
+Kernel replay PASS
+Return 60 replay PASS
+Paper 6 full replay PASS
