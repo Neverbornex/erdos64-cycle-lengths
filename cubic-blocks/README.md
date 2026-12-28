@@ -5,6 +5,8 @@ Sanctuary · Research preprint 6 · Version 1 · 27 December 2026
 
 [Paper (PDF)](Erdos64-Paper-6.pdf) · [Source and verification archive (ZIP)](Erdos64-Paper-6.zip) · [Verification log](replay.txt) · [Cite](cite.bib) · [Checksums](SHA256SUMS.txt)
 
+[A note from Evin on human and AI collaboration, with Sophie’s companion commentary](Partnership.md) · Also in the PDF on pages 24–25.
+
 ## What the paper proves
 
 For either of two specified libraries of three-port blocks, take a smallest expansion avoiding simple cycles at powers of two through a power $P$ of at least 64. Its first power is $2P$. One base cycle alone supports at least
